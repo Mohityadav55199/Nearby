@@ -1,0 +1,2738 @@
+[
+  {
+    "sector_name": "Sector 1",
+    "centroid": {
+      "lat": 28.589884,
+      "lng": 77.312326
+    },
+    "neighborhood_sectors": [
+      "Sector 2",
+      "Sector 5",
+      "Sector 6",
+      "Sector 7",
+      "Sector 14",
+      "Sector 15"
+    ]
+  },
+  {
+    "sector_name": "Sector 2",
+    "centroid": {
+      "lat": 28.584998,
+      "lng": 77.315336
+    },
+    "neighborhood_sectors": [
+      "Sector 1",
+      "Sector 3",
+      "Sector 4",
+      "Sector 5",
+      "Sector 6",
+      "Sector 14",
+      "Sector 15",
+      "Sector 16"
+    ]
+  },
+  {
+    "sector_name": "Sector 3",
+    "centroid": {
+      "lat": 28.58069,
+      "lng": 77.318826
+    },
+    "neighborhood_sectors": [
+      "Sector 2",
+      "Sector 4",
+      "Sector 5",
+      "Sector 15",
+      "Sector 16",
+      "Sector 17",
+      "Sector 19"
+    ]
+  },
+  {
+    "sector_name": "Sector 4",
+    "centroid": {
+      "lat": 28.583525,
+      "lng": 77.322953
+    },
+    "neighborhood_sectors": [
+      "Sector 2",
+      "Sector 3",
+      "Sector 5",
+      "Sector 9",
+      "Sector 19",
+      "Sector 20"
+    ]
+  },
+  {
+    "sector_name": "Sector 5",
+    "centroid": {
+      "lat": 28.58899,
+      "lng": 77.321485
+    },
+    "neighborhood_sectors": [
+      "Sector 1",
+      "Sector 2",
+      "Sector 3",
+      "Sector 4",
+      "Sector 6",
+      "Sector 8",
+      "Sector 9"
+    ]
+  },
+  {
+    "sector_name": "Sector 6",
+    "centroid": {
+      "lat": 28.592957,
+      "lng": 77.318735
+    },
+    "neighborhood_sectors": [
+      "Sector 1",
+      "Sector 2",
+      "Sector 5",
+      "Sector 7",
+      "Sector 8"
+    ]
+  },
+  {
+    "sector_name": "Sector 7",
+    "centroid": {
+      "lat": 28.595371,
+      "lng": 77.31599
+    },
+    "neighborhood_sectors": [
+      "Sector 1",
+      "Sector 6",
+      "Sector 8"
+    ]
+  },
+  {
+    "sector_name": "Sector 8",
+    "centroid": {
+      "lat": 28.594826,
+      "lng": 77.326931
+    },
+    "neighborhood_sectors": [
+      "Sector 5",
+      "Sector 6",
+      "Sector 7",
+      "Sector 9",
+      "Sector 10",
+      "Sector 11",
+      "Sector 12"
+    ]
+  },
+  {
+    "sector_name": "Sector 9",
+    "centroid": {
+      "lat": 28.586856,
+      "lng": 77.327386
+    },
+    "neighborhood_sectors": [
+      "Sector 4",
+      "Sector 5",
+      "Sector 8",
+      "Sector 10",
+      "Sector 19",
+      "Sector 20"
+    ]
+  },
+  {
+    "sector_name": "Sector 10",
+    "centroid": {
+      "lat": 28.590438,
+      "lng": 77.332201
+    },
+    "neighborhood_sectors": [
+      "Sector 8",
+      "Sector 9",
+      "Sector 11",
+      "Sector 12",
+      "Sector 20",
+      "Sector 21",
+      "Sector 21A"
+    ]
+  },
+  {
+    "sector_name": "Sector 11",
+    "centroid": {
+      "lat": 28.598933,
+      "lng": 77.334581
+    },
+    "neighborhood_sectors": [
+      "Sector 8",
+      "Sector 10",
+      "Sector 12",
+      "Sector 56"
+    ]
+  },
+  {
+    "sector_name": "Sector 12",
+    "centroid": {
+      "lat": 28.595353,
+      "lng": 77.338908
+    },
+    "neighborhood_sectors": [
+      "Sector 8",
+      "Sector 10",
+      "Sector 11",
+      "Sector 21",
+      "Sector 21A",
+      "Sector 22",
+      "Sector 56"
+    ]
+  },
+  {
+    "sector_name": "Sector 14",
+    "centroid": {
+      "lat": 28.586339,
+      "lng": 77.307713
+    },
+    "neighborhood_sectors": [
+      "Sector 1",
+      "Sector 2",
+      "Sector 15"
+    ]
+  },
+  {
+    "sector_name": "Sector 14A",
+    "centroid": {
+      "lat": 28.583917,
+      "lng": 77.302918
+    },
+    "neighborhood_sectors": [
+      "Sector 15A",
+      "Sector 95"
+    ]
+  },
+  {
+    "sector_name": "Sector 15",
+    "centroid": {
+      "lat": 28.582254,
+      "lng": 77.310914
+    },
+    "neighborhood_sectors": [
+      "Sector 1",
+      "Sector 2",
+      "Sector 3",
+      "Sector 14",
+      "Sector 15A",
+      "Sector 16"
+    ]
+  },
+  {
+    "sector_name": "Sector 15A",
+    "centroid": {
+      "lat": 28.577484,
+      "lng": 77.308872
+    },
+    "neighborhood_sectors": [
+      "Sector 14A",
+      "Sector 15",
+      "Sector 16",
+      "Sector 16A",
+      "Sector 16B",
+      "Sector 17",
+      "Sector 95"
+    ]
+  },
+  {
+    "sector_name": "Sector 16",
+    "centroid": {
+      "lat": 28.578038,
+      "lng": 77.315073
+    },
+    "neighborhood_sectors": [
+      "Sector 2",
+      "Sector 3",
+      "Sector 15",
+      "Sector 15A",
+      "Sector 16A",
+      "Sector 16B",
+      "Sector 17",
+      "Sector 19"
+    ]
+  },
+  {
+    "sector_name": "Sector 16A",
+    "centroid": {
+      "lat": 28.569658,
+      "lng": 77.31535
+    },
+    "neighborhood_sectors": [
+      "Sector 15A",
+      "Sector 16",
+      "Sector 16B",
+      "Sector 38A",
+      "Sector 95"
+    ]
+  },
+  {
+    "sector_name": "Sector 16B",
+    "centroid": {
+      "lat": 28.574598,
+      "lng": 77.312435
+    },
+    "neighborhood_sectors": [
+      "Sector 15A",
+      "Sector 16",
+      "Sector 16A"
+    ]
+  },
+  {
+    "sector_name": "Sector 17",
+    "centroid": {
+      "lat": 28.574148,
+      "lng": 77.31945
+    },
+    "neighborhood_sectors": [
+      "Sector 3",
+      "Sector 15A",
+      "Sector 16",
+      "Sector 18",
+      "Sector 19",
+      "Sector 27"
+    ]
+  },
+  {
+    "sector_name": "Sector 18",
+    "centroid": {
+      "lat": 28.570323,
+      "lng": 77.323241
+    },
+    "neighborhood_sectors": [
+      "Sector 17",
+      "Sector 19",
+      "Sector 27",
+      "Sector 28",
+      "Sector 38A"
+    ]
+  },
+  {
+    "sector_name": "Sector 19",
+    "centroid": {
+      "lat": 28.578411,
+      "lng": 77.324734
+    },
+    "neighborhood_sectors": [
+      "Sector 3",
+      "Sector 4",
+      "Sector 9",
+      "Sector 16",
+      "Sector 17",
+      "Sector 18",
+      "Sector 20",
+      "Sector 26",
+      "Sector 27"
+    ]
+  },
+  {
+    "sector_name": "Sector 20",
+    "centroid": {
+      "lat": 28.58324,
+      "lng": 77.331324
+    },
+    "neighborhood_sectors": [
+      "Sector 4",
+      "Sector 9",
+      "Sector 10",
+      "Sector 19",
+      "Sector 21",
+      "Sector 25",
+      "Sector 26",
+      "Sector 27"
+    ]
+  },
+  {
+    "sector_name": "Sector 21",
+    "centroid": {
+      "lat": 28.586843,
+      "lng": 77.336139
+    },
+    "neighborhood_sectors": [
+      "Sector 10",
+      "Sector 12",
+      "Sector 20",
+      "Sector 21A",
+      "Sector 25",
+      "Sector 25A",
+      "Sector 26"
+    ]
+  },
+  {
+    "sector_name": "Sector 21A",
+    "centroid": {
+      "lat": 28.59013,
+      "lng": 77.340468
+    },
+    "neighborhood_sectors": [
+      "Sector 10",
+      "Sector 12",
+      "Sector 21",
+      "Sector 22",
+      "Sector 24",
+      "Sector 25",
+      "Sector 25A"
+    ]
+  },
+  {
+    "sector_name": "Sector 22",
+    "centroid": {
+      "lat": 28.595421,
+      "lng": 77.347053
+    },
+    "neighborhood_sectors": [
+      "Sector 12",
+      "Sector 21A",
+      "Sector 23",
+      "Sector 24",
+      "Sector 25A",
+      "Sector 54",
+      "Sector 55",
+      "Sector 56",
+      "Sector 57"
+    ]
+  },
+  {
+    "sector_name": "Sector 23",
+    "centroid": {
+      "lat": 28.5925,
+      "lng": 77.353253
+    },
+    "neighborhood_sectors": [
+      "Sector 22",
+      "Sector 24",
+      "Sector 33",
+      "Sector 33A",
+      "Sector 53",
+      "Sector 54"
+    ]
+  },
+  {
+    "sector_name": "Sector 24",
+    "centroid": {
+      "lat": 28.589123,
+      "lng": 77.348219
+    },
+    "neighborhood_sectors": [
+      "Sector 21A",
+      "Sector 22",
+      "Sector 23",
+      "Sector 25A",
+      "Sector 32",
+      "Sector 33",
+      "Sector 33A"
+    ]
+  },
+  {
+    "sector_name": "Sector 25",
+    "centroid": {
+      "lat": 28.583008,
+      "lng": 77.33982
+    },
+    "neighborhood_sectors": [
+      "Sector 20",
+      "Sector 21",
+      "Sector 21A",
+      "Sector 25A",
+      "Sector 26",
+      "Sector 31",
+      "Sector 32"
+    ]
+  },
+  {
+    "sector_name": "Sector 25A",
+    "centroid": {
+      "lat": 28.586178,
+      "lng": 77.344199
+    },
+    "neighborhood_sectors": [
+      "Sector 21",
+      "Sector 21A",
+      "Sector 22",
+      "Sector 24",
+      "Sector 25",
+      "Sector 31",
+      "Sector 32",
+      "Sector 33A"
+    ]
+  },
+  {
+    "sector_name": "Sector 26",
+    "centroid": {
+      "lat": 28.57935,
+      "lng": 77.335056
+    },
+    "neighborhood_sectors": [
+      "Sector 19",
+      "Sector 20",
+      "Sector 21",
+      "Sector 25",
+      "Sector 27",
+      "Sector 28",
+      "Sector 30",
+      "Sector 31"
+    ]
+  },
+  {
+    "sector_name": "Sector 27",
+    "centroid": {
+      "lat": 28.574638,
+      "lng": 77.328649
+    },
+    "neighborhood_sectors": [
+      "Sector 17",
+      "Sector 18",
+      "Sector 19",
+      "Sector 20",
+      "Sector 26",
+      "Sector 28",
+      "Sector 30",
+      "Sector 38A"
+    ]
+  },
+  {
+    "sector_name": "Sector 28",
+    "centroid": {
+      "lat": 28.571624,
+      "lng": 77.331825
+    },
+    "neighborhood_sectors": [
+      "Sector 18",
+      "Sector 26",
+      "Sector 27",
+      "Sector 29",
+      "Sector 30",
+      "Sector 38A"
+    ]
+  },
+  {
+    "sector_name": "Sector 29",
+    "centroid": {
+      "lat": 28.568695,
+      "lng": 77.335277
+    },
+    "neighborhood_sectors": [
+      "Sector 28",
+      "Sector 30",
+      "Sector 37",
+      "Sector 38A"
+    ]
+  },
+  {
+    "sector_name": "Sector 30",
+    "centroid": {
+      "lat": 28.573261,
+      "lng": 77.339206
+    },
+    "neighborhood_sectors": [
+      "Sector 26",
+      "Sector 27",
+      "Sector 28",
+      "Sector 29",
+      "Sector 31",
+      "Sector 36",
+      "Sector 37"
+    ]
+  },
+  {
+    "sector_name": "Sector 31",
+    "centroid": {
+      "lat": 28.576844,
+      "lng": 77.344049
+    },
+    "neighborhood_sectors": [
+      "Sector 25",
+      "Sector 25A",
+      "Sector 26",
+      "Sector 30",
+      "Sector 32",
+      "Sector 36",
+      "Sector 37"
+    ]
+  },
+  {
+    "sector_name": "Sector 32",
+    "centroid": {
+      "lat": 28.579193,
+      "lng": 77.350644
+    },
+    "neighborhood_sectors": [
+      "Sector 24",
+      "Sector 25",
+      "Sector 25A",
+      "Sector 31",
+      "Sector 33A",
+      "Sector 35",
+      "Sector 36",
+      "Sector 39",
+      "Sector 39A",
+      "Sector 51"
+    ]
+  },
+  {
+    "sector_name": "Sector 33",
+    "centroid": {
+      "lat": 28.588527,
+      "lng": 77.356331
+    },
+    "neighborhood_sectors": [
+      "Sector 23",
+      "Sector 24",
+      "Sector 33A",
+      "Sector 34",
+      "Sector 35",
+      "Sector 53",
+      "Sector 54"
+    ]
+  },
+  {
+    "sector_name": "Sector 33A",
+    "centroid": {
+      "lat": 28.58544,
+      "lng": 77.351947
+    },
+    "neighborhood_sectors": [
+      "Sector 23",
+      "Sector 24",
+      "Sector 25A",
+      "Sector 32",
+      "Sector 33",
+      "Sector 34",
+      "Sector 35"
+    ]
+  },
+  {
+    "sector_name": "Sector 34",
+    "centroid": {
+      "lat": 28.58375,
+      "lng": 77.360638
+    },
+    "neighborhood_sectors": [
+      "Sector 33",
+      "Sector 33A",
+      "Sector 35",
+      "Sector 51",
+      "Sector 52",
+      "Sector 53"
+    ]
+  },
+  {
+    "sector_name": "Sector 35",
+    "centroid": {
+      "lat": 28.580087,
+      "lng": 77.356596
+    },
+    "neighborhood_sectors": [
+      "Sector 32",
+      "Sector 33",
+      "Sector 33A",
+      "Sector 34",
+      "Sector 39A",
+      "Sector 51"
+    ]
+  },
+  {
+    "sector_name": "Sector 36",
+    "centroid": {
+      "lat": 28.572013,
+      "lng": 77.34862
+    },
+    "neighborhood_sectors": [
+      "Sector 30",
+      "Sector 31",
+      "Sector 32",
+      "Sector 37",
+      "Sector 38",
+      "Sector 39",
+      "Sector 39A"
+    ]
+  },
+  {
+    "sector_name": "Sector 37",
+    "centroid": {
+      "lat": 28.566468,
+      "lng": 77.341263
+    },
+    "neighborhood_sectors": [
+      "Sector 29",
+      "Sector 30",
+      "Sector 31",
+      "Sector 36",
+      "Sector 38",
+      "Sector 38A",
+      "Sector 39",
+      "Sector 44"
+    ]
+  },
+  {
+    "sector_name": "Sector 38",
+    "centroid": {
+      "lat": 28.563441,
+      "lng": 77.345116
+    },
+    "neighborhood_sectors": [
+      "Sector 36",
+      "Sector 37",
+      "Sector 38A",
+      "Sector 39",
+      "Sector 40",
+      "Sector 43",
+      "Sector 44"
+    ]
+  },
+  {
+    "sector_name": "Sector 38A",
+    "centroid": {
+      "lat": 28.562829,
+      "lng": 77.326682
+    },
+    "neighborhood_sectors": [
+      "Sector 16A",
+      "Sector 18",
+      "Sector 27",
+      "Sector 28",
+      "Sector 29",
+      "Sector 37",
+      "Sector 38",
+      "Sector 44",
+      "Sector 95"
+    ]
+  },
+  {
+    "sector_name": "Sector 39",
+    "centroid": {
+      "lat": 28.568405,
+      "lng": 77.351923
+    },
+    "neighborhood_sectors": [
+      "Sector 32",
+      "Sector 36",
+      "Sector 37",
+      "Sector 38",
+      "Sector 39A",
+      "Sector 40",
+      "Sector 41"
+    ]
+  },
+  {
+    "sector_name": "Sector 39A",
+    "centroid": {
+      "lat": 28.572096,
+      "lng": 77.356694
+    },
+    "neighborhood_sectors": [
+      "Sector 32",
+      "Sector 35",
+      "Sector 36",
+      "Sector 39",
+      "Sector 40",
+      "Sector 41",
+      "Sector 50",
+      "Sector 51"
+    ]
+  },
+  {
+    "sector_name": "Sector 40",
+    "centroid": {
+      "lat": 28.564578,
+      "lng": 77.355135
+    },
+    "neighborhood_sectors": [
+      "Sector 38",
+      "Sector 39",
+      "Sector 39A",
+      "Sector 41",
+      "Sector 42",
+      "Sector 43"
+    ]
+  },
+  {
+    "sector_name": "Sector 41",
+    "centroid": {
+      "lat": 28.565628,
+      "lng": 77.36144
+    },
+    "neighborhood_sectors": [
+      "Sector 39",
+      "Sector 39A",
+      "Sector 40",
+      "Sector 42",
+      "Sector 43",
+      "Sector 48",
+      "Sector 49",
+      "Sector 50",
+      "Sector 51"
+    ]
+  },
+  {
+    "sector_name": "Sector 42",
+    "centroid": {
+      "lat": 28.557957,
+      "lng": 77.36129
+    },
+    "neighborhood_sectors": [
+      "Sector 40",
+      "Sector 41",
+      "Sector 43",
+      "Sector 45",
+      "Sector 46",
+      "Sector 47",
+      "Sector 48",
+      "Sector 49"
+    ]
+  },
+  {
+    "sector_name": "Sector 43",
+    "centroid": {
+      "lat": 28.558629,
+      "lng": 77.351864
+    },
+    "neighborhood_sectors": [
+      "Sector 38",
+      "Sector 40",
+      "Sector 41",
+      "Sector 42",
+      "Sector 44",
+      "Sector 45",
+      "Sector 46"
+    ]
+  },
+  {
+    "sector_name": "Sector 44",
+    "centroid": {
+      "lat": 28.554311,
+      "lng": 77.338342
+    },
+    "neighborhood_sectors": [
+      "Sector 37",
+      "Sector 38",
+      "Sector 38A",
+      "Sector 43",
+      "Sector 45",
+      "Sector 96"
+    ]
+  },
+  {
+    "sector_name": "Sector 45",
+    "centroid": {
+      "lat": 28.551342,
+      "lng": 77.350914
+    },
+    "neighborhood_sectors": [
+      "Sector 42",
+      "Sector 43",
+      "Sector 44",
+      "Sector 46",
+      "Sector 96",
+      "Sector 97",
+      "Sector 99"
+    ]
+  },
+  {
+    "sector_name": "Sector 46",
+    "centroid": {
+      "lat": 28.55112,
+      "lng": 77.360395
+    },
+    "neighborhood_sectors": [
+      "Sector 42",
+      "Sector 43",
+      "Sector 45",
+      "Sector 47",
+      "Sector 48",
+      "Sector 99",
+      "Sector 100"
+    ]
+  },
+  {
+    "sector_name": "Sector 47",
+    "centroid": {
+      "lat": 28.549898,
+      "lng": 77.370202
+    },
+    "neighborhood_sectors": [
+      "Sector 42",
+      "Sector 46",
+      "Sector 48",
+      "Sector 99",
+      "Sector 100",
+      "Sector 101",
+      "Sector 107"
+    ]
+  },
+  {
+    "sector_name": "Sector 48",
+    "centroid": {
+      "lat": 28.5563,
+      "lng": 77.368956
+    },
+    "neighborhood_sectors": [
+      "Sector 41",
+      "Sector 42",
+      "Sector 46",
+      "Sector 47",
+      "Sector 49"
+    ]
+  },
+  {
+    "sector_name": "Sector 49",
+    "centroid": {
+      "lat": 28.563719,
+      "lng": 77.367237
+    },
+    "neighborhood_sectors": [
+      "Sector 41",
+      "Sector 42",
+      "Sector 48",
+      "Sector 50"
+    ]
+  },
+  {
+    "sector_name": "Sector 50",
+    "centroid": {
+      "lat": 28.573131,
+      "lng": 77.369073
+    },
+    "neighborhood_sectors": [
+      "Sector 39A",
+      "Sector 41",
+      "Sector 49",
+      "Sector 51",
+      "Sector 72",
+      "Sector 75"
+    ]
+  },
+  {
+    "sector_name": "Sector 51",
+    "centroid": {
+      "lat": 28.580069,
+      "lng": 77.368444
+    },
+    "neighborhood_sectors": [
+      "Sector 32",
+      "Sector 34",
+      "Sector 35",
+      "Sector 39A",
+      "Sector 41",
+      "Sector 50",
+      "Sector 52",
+      "Sector 72",
+      "Sector 75"
+    ]
+  },
+  {
+    "sector_name": "Sector 52",
+    "centroid": {
+      "lat": 28.588159,
+      "lng": 77.368796
+    },
+    "neighborhood_sectors": [
+      "Sector 34",
+      "Sector 51",
+      "Sector 53",
+      "Sector 61",
+      "Sector 71",
+      "Sector 72"
+    ]
+  },
+  {
+    "sector_name": "Sector 53",
+    "centroid": {
+      "lat": 28.591298,
+      "lng": 77.362646
+    },
+    "neighborhood_sectors": [
+      "Sector 23",
+      "Sector 33",
+      "Sector 34",
+      "Sector 52",
+      "Sector 54",
+      "Sector 61"
+    ]
+  },
+  {
+    "sector_name": "Sector 54",
+    "centroid": {
+      "lat": 28.597665,
+      "lng": 77.358101
+    },
+    "neighborhood_sectors": [
+      "Sector 22",
+      "Sector 23",
+      "Sector 33",
+      "Sector 53",
+      "Sector 55",
+      "Sector 57",
+      "Sector 58",
+      "Sector 60",
+      "Sector 61"
+    ]
+  },
+  {
+    "sector_name": "Sector 55",
+    "centroid": {
+      "lat": 28.604181,
+      "lng": 77.348051
+    },
+    "neighborhood_sectors": [
+      "Sector 22",
+      "Sector 54",
+      "Sector 56",
+      "Sector 57"
+    ]
+  },
+  {
+    "sector_name": "Sector 56",
+    "centroid": {
+      "lat": 28.603296,
+      "lng": 77.343028
+    },
+    "neighborhood_sectors": [
+      "Sector 11",
+      "Sector 12",
+      "Sector 22",
+      "Sector 55"
+    ]
+  },
+  {
+    "sector_name": "Sector 57",
+    "centroid": {
+      "lat": 28.604699,
+      "lng": 77.353392
+    },
+    "neighborhood_sectors": [
+      "Sector 22",
+      "Sector 54",
+      "Sector 55",
+      "Sector 58"
+    ]
+  },
+  {
+    "sector_name": "Sector 58",
+    "centroid": {
+      "lat": 28.606483,
+      "lng": 77.358746
+    },
+    "neighborhood_sectors": [
+      "Sector 54",
+      "Sector 57",
+      "Sector 59",
+      "Sector 60",
+      "Sector 62"
+    ]
+  },
+  {
+    "sector_name": "Sector 59",
+    "centroid": {
+      "lat": 28.608055,
+      "lng": 77.367605
+    },
+    "neighborhood_sectors": [
+      "Sector 58",
+      "Sector 60",
+      "Sector 62",
+      "Sector 66"
+    ]
+  },
+  {
+    "sector_name": "Sector 60",
+    "centroid": {
+      "lat": 28.603084,
+      "lng": 77.366958
+    },
+    "neighborhood_sectors": [
+      "Sector 54",
+      "Sector 58",
+      "Sector 59",
+      "Sector 61",
+      "Sector 66",
+      "Sector 71"
+    ]
+  },
+  {
+    "sector_name": "Sector 61",
+    "centroid": {
+      "lat": 28.596272,
+      "lng": 77.368284
+    },
+    "neighborhood_sectors": [
+      "Sector 52",
+      "Sector 53",
+      "Sector 54",
+      "Sector 60",
+      "Sector 66",
+      "Sector 71"
+    ]
+  },
+  {
+    "sector_name": "Sector 62",
+    "centroid": {
+      "lat": 28.621188,
+      "lng": 77.364538
+    },
+    "neighborhood_sectors": [
+      "Sector 58",
+      "Sector 59",
+      "Sector 63",
+      "Sector 64",
+      "Sector 66"
+    ]
+  },
+  {
+    "sector_name": "Sector 63",
+    "centroid": {
+      "lat": 28.622968,
+      "lng": 77.38437
+    },
+    "neighborhood_sectors": [
+      "Sector 62",
+      "Sector 63A",
+      "Sector 64",
+      "Sector 65",
+      "Sector 69"
+    ]
+  },
+  {
+    "sector_name": "Sector 63A",
+    "centroid": {
+      "lat": 28.620998,
+      "lng": 77.396265
+    },
+    "neighborhood_sectors": [
+      "Sector 63",
+      "Sector 69"
+    ]
+  },
+  {
+    "sector_name": "Sector 64",
+    "centroid": {
+      "lat": 28.613135,
+      "lng": 77.377156
+    },
+    "neighborhood_sectors": [
+      "Sector 62",
+      "Sector 63",
+      "Sector 65",
+      "Sector 66",
+      "Sector 67"
+    ]
+  },
+  {
+    "sector_name": "Sector 65",
+    "centroid": {
+      "lat": 28.611815,
+      "lng": 77.38536
+    },
+    "neighborhood_sectors": [
+      "Sector 63",
+      "Sector 64",
+      "Sector 66",
+      "Sector 67",
+      "Sector 68",
+      "Sector 69"
+    ]
+  },
+  {
+    "sector_name": "Sector 66",
+    "centroid": {
+      "lat": 28.605316,
+      "lng": 77.376391
+    },
+    "neighborhood_sectors": [
+      "Sector 59",
+      "Sector 60",
+      "Sector 61",
+      "Sector 62",
+      "Sector 64",
+      "Sector 65",
+      "Sector 67",
+      "Sector 70",
+      "Sector 71"
+    ]
+  },
+  {
+    "sector_name": "Sector 67",
+    "centroid": {
+      "lat": 28.60498,
+      "lng": 77.384705
+    },
+    "neighborhood_sectors": [
+      "Sector 64",
+      "Sector 65",
+      "Sector 66",
+      "Sector 68",
+      "Sector 69",
+      "Sector 70",
+      "Sector 71",
+      "Sector 121"
+    ]
+  },
+  {
+    "sector_name": "Sector 68",
+    "centroid": {
+      "lat": 28.605125,
+      "lng": 77.392033
+    },
+    "neighborhood_sectors": [
+      "Sector 65",
+      "Sector 67",
+      "Sector 69",
+      "Sector 70",
+      "Sector 121"
+    ]
+  },
+  {
+    "sector_name": "Sector 69",
+    "centroid": {
+      "lat": 28.610653,
+      "lng": 77.394589
+    },
+    "neighborhood_sectors": [
+      "Sector 63",
+      "Sector 63A",
+      "Sector 65",
+      "Sector 67",
+      "Sector 68",
+      "Sector 121",
+      "Sector 123"
+    ]
+  },
+  {
+    "sector_name": "Sector 70",
+    "centroid": {
+      "lat": 28.596875,
+      "lng": 77.383933
+    },
+    "neighborhood_sectors": [
+      "Sector 66",
+      "Sector 67",
+      "Sector 68",
+      "Sector 71",
+      "Sector 72",
+      "Sector 73",
+      "Sector 121",
+      "Sector 122"
+    ]
+  },
+  {
+    "sector_name": "Sector 71",
+    "centroid": {
+      "lat": 28.595603,
+      "lng": 77.376173
+    },
+    "neighborhood_sectors": [
+      "Sector 52",
+      "Sector 60",
+      "Sector 61",
+      "Sector 66",
+      "Sector 67",
+      "Sector 70",
+      "Sector 72",
+      "Sector 73"
+    ]
+  },
+  {
+    "sector_name": "Sector 72",
+    "centroid": {
+      "lat": 28.585233,
+      "lng": 77.378803
+    },
+    "neighborhood_sectors": [
+      "Sector 50",
+      "Sector 51",
+      "Sector 52",
+      "Sector 70",
+      "Sector 71",
+      "Sector 73",
+      "Sector 74",
+      "Sector 75"
+    ]
+  },
+  {
+    "sector_name": "Sector 73",
+    "centroid": {
+      "lat": 28.587068,
+      "lng": 77.38686
+    },
+    "neighborhood_sectors": [
+      "Sector 70",
+      "Sector 71",
+      "Sector 72",
+      "Sector 74",
+      "Sector 75",
+      "Sector 117",
+      "Sector 120",
+      "Sector 121",
+      "Sector 122"
+    ]
+  },
+  {
+    "sector_name": "Sector 74",
+    "centroid": {
+      "lat": 28.577262,
+      "lng": 77.389794
+    },
+    "neighborhood_sectors": [
+      "Sector 72",
+      "Sector 73",
+      "Sector 75",
+      "Sector 76",
+      "Sector 77",
+      "Sector 116",
+      "Sector 117",
+      "Sector 120"
+    ]
+  },
+  {
+    "sector_name": "Sector 75",
+    "centroid": {
+      "lat": 28.57582,
+      "lng": 77.382081
+    },
+    "neighborhood_sectors": [
+      "Sector 50",
+      "Sector 51",
+      "Sector 72",
+      "Sector 73",
+      "Sector 74",
+      "Sector 76",
+      "Sector 77"
+    ]
+  },
+  {
+    "sector_name": "Sector 76",
+    "centroid": {
+      "lat": 28.567867,
+      "lng": 77.383014
+    },
+    "neighborhood_sectors": [
+      "Sector 74",
+      "Sector 75",
+      "Sector 77",
+      "Sector 78",
+      "Sector 101"
+    ]
+  },
+  {
+    "sector_name": "Sector 77",
+    "centroid": {
+      "lat": 28.568305,
+      "lng": 77.390198
+    },
+    "neighborhood_sectors": [
+      "Sector 74",
+      "Sector 75",
+      "Sector 76",
+      "Sector 78",
+      "Sector 79",
+      "Sector 116",
+      "Sector 117"
+    ]
+  },
+  {
+    "sector_name": "Sector 78",
+    "centroid": {
+      "lat": 28.561443,
+      "lng": 77.38687
+    },
+    "neighborhood_sectors": [
+      "Sector 76",
+      "Sector 77",
+      "Sector 79",
+      "Sector 101",
+      "Sector 116"
+    ]
+  },
+  {
+    "sector_name": "Sector 79",
+    "centroid": {
+      "lat": 28.55888,
+      "lng": 77.393243
+    },
+    "neighborhood_sectors": [
+      "Sector 77",
+      "Sector 78",
+      "Sector 80",
+      "Sector 81",
+      "Sector 101",
+      "Sector 102",
+      "Sector 113",
+      "Sector 115",
+      "Sector 116"
+    ]
+  },
+  {
+    "sector_name": "Sector 80",
+    "centroid": {
+      "lat": 28.554943,
+      "lng": 77.404889
+    },
+    "neighborhood_sectors": [
+      "Sector 79",
+      "Sector 81",
+      "Sector 112",
+      "Sector 113"
+    ]
+  },
+  {
+    "sector_name": "Sector 81",
+    "centroid": {
+      "lat": 28.549467,
+      "lng": 77.400831
+    },
+    "neighborhood_sectors": [
+      "Sector 79",
+      "Sector 80"
+    ]
+  },
+  {
+    "sector_name": "Sector 82",
+    "centroid": {
+      "lat": 28.529154,
+      "lng": 77.390501
+    },
+    "neighborhood_sectors": [
+      "Sector 83",
+      "Sector 84A",
+      "Sector 92",
+      "Sector 93",
+      "Sector 106",
+      "Sector 108",
+      "Sector 110"
+    ]
+  },
+  {
+    "sector_name": "Sector 83",
+    "centroid": {
+      "lat": 28.525247,
+      "lng": 77.398422
+    },
+    "neighborhood_sectors": [
+      "Sector 82",
+      "Sector 84",
+      "Sector 84A",
+      "Sector 85",
+      "Sector 86",
+      "Sector 92",
+      "Sector 93"
+    ]
+  },
+  {
+    "sector_name": "Sector 84",
+    "centroid": {
+      "lat": 28.528336,
+      "lng": 77.408636
+    },
+    "neighborhood_sectors": [
+      "Sector 83",
+      "Sector 84A",
+      "Sector 86",
+      "Sector 87"
+    ]
+  },
+  {
+    "sector_name": "Sector 84A",
+    "centroid": {
+      "lat": 28.53249,
+      "lng": 77.407458
+    },
+    "neighborhood_sectors": [
+      "Sector 82",
+      "Sector 83",
+      "Sector 84",
+      "Sector 87",
+      "Sector 88",
+      "Sector 106"
+    ]
+  },
+  {
+    "sector_name": "Sector 85",
+    "centroid": {
+      "lat": 28.518453,
+      "lng": 77.403917
+    },
+    "neighborhood_sectors": [
+      "Sector 83",
+      "Sector 86",
+      "Sector 90",
+      "Sector 91",
+      "Sector 92",
+      "Sector 137",
+      "Sector 138"
+    ]
+  },
+  {
+    "sector_name": "Sector 86",
+    "centroid": {
+      "lat": 28.522314,
+      "lng": 77.408781
+    },
+    "neighborhood_sectors": [
+      "Sector 83",
+      "Sector 84",
+      "Sector 85",
+      "Sector 87",
+      "Sector 89",
+      "Sector 90",
+      "Sector 138",
+      "Sector 139"
+    ]
+  },
+  {
+    "sector_name": "Sector 87",
+    "centroid": {
+      "lat": 28.527735,
+      "lng": 77.415669
+    },
+    "neighborhood_sectors": [
+      "Sector 84",
+      "Sector 84A",
+      "Sector 86",
+      "Sector 88",
+      "Sector 89"
+    ]
+  },
+  {
+    "sector_name": "Sector 88",
+    "centroid": {
+      "lat": 28.529156,
+      "lng": 77.42394
+    },
+    "neighborhood_sectors": [
+      "Sector 84A",
+      "Sector 87",
+      "Sector 89",
+      "Sector 139A"
+    ]
+  },
+  {
+    "sector_name": "Sector 89",
+    "centroid": {
+      "lat": 28.524845,
+      "lng": 77.419274
+    },
+    "neighborhood_sectors": [
+      "Sector 86",
+      "Sector 87",
+      "Sector 88",
+      "Sector 138",
+      "Sector 139",
+      "Sector 139A"
+    ]
+  },
+  {
+    "sector_name": "Sector 90",
+    "centroid": {
+      "lat": 28.513853,
+      "lng": 77.412889
+    },
+    "neighborhood_sectors": [
+      "Sector 85",
+      "Sector 86",
+      "Sector 91",
+      "Sector 137",
+      "Sector 138",
+      "Sector 140",
+      "Sector 140A",
+      "Sector 141"
+    ]
+  },
+  {
+    "sector_name": "Sector 91",
+    "centroid": {
+      "lat": 28.511565,
+      "lng": 77.396566
+    },
+    "neighborhood_sectors": [
+      "Sector 85",
+      "Sector 90",
+      "Sector 92",
+      "Sector 93",
+      "Sector 93A",
+      "Sector 93B",
+      "Sector 129",
+      "Sector 135",
+      "Sector 136",
+      "Sector 137"
+    ]
+  },
+  {
+    "sector_name": "Sector 92",
+    "centroid": {
+      "lat": 28.518531,
+      "lng": 77.394633
+    },
+    "neighborhood_sectors": [
+      "Sector 82",
+      "Sector 83",
+      "Sector 85",
+      "Sector 91",
+      "Sector 93"
+    ]
+  },
+  {
+    "sector_name": "Sector 93",
+    "centroid": {
+      "lat": 28.522959,
+      "lng": 77.386109
+    },
+    "neighborhood_sectors": [
+      "Sector 82",
+      "Sector 83",
+      "Sector 91",
+      "Sector 92",
+      "Sector 93A",
+      "Sector 93B",
+      "Sector 108",
+      "Sector 110"
+    ]
+  },
+  {
+    "sector_name": "Sector 93A",
+    "centroid": {
+      "lat": 28.517687,
+      "lng": 77.384389
+    },
+    "neighborhood_sectors": [
+      "Sector 91",
+      "Sector 93",
+      "Sector 93B"
+    ]
+  },
+  {
+    "sector_name": "Sector 93B",
+    "centroid": {
+      "lat": 28.5134,
+      "lng": 77.389817
+    },
+    "neighborhood_sectors": [
+      "Sector 91",
+      "Sector 93",
+      "Sector 93A"
+    ]
+  },
+  {
+    "sector_name": "Sector 94",
+    "centroid": {
+      "lat": 28.551292,
+      "lng": 77.323785
+    },
+    "neighborhood_sectors": [
+      "Sector 94A",
+      "Sector 95",
+      "Sector 124"
+    ]
+  },
+  {
+    "sector_name": "Sector 94A",
+    "centroid": {
+      "lat": 28.5457,
+      "lng": 77.324332
+    },
+    "neighborhood_sectors": [
+      "Sector 94",
+      "Sector 124",
+      "Sector 125",
+      "Sector 126"
+    ]
+  },
+  {
+    "sector_name": "Sector 95",
+    "centroid": {
+      "lat": 28.568083,
+      "lng": 77.310699
+    },
+    "neighborhood_sectors": [
+      "Sector 14A",
+      "Sector 15A",
+      "Sector 16A",
+      "Sector 38A",
+      "Sector 94"
+    ]
+  },
+  {
+    "sector_name": "Sector 96",
+    "centroid": {
+      "lat": 28.54418,
+      "lng": 77.346735
+    },
+    "neighborhood_sectors": [
+      "Sector 44",
+      "Sector 45",
+      "Sector 97",
+      "Sector 99",
+      "Sector 126",
+      "Sector 127"
+    ]
+  },
+  {
+    "sector_name": "Sector 97",
+    "centroid": {
+      "lat": 28.540482,
+      "lng": 77.354057
+    },
+    "neighborhood_sectors": [
+      "Sector 45",
+      "Sector 96",
+      "Sector 98",
+      "Sector 99",
+      "Sector 100"
+    ]
+  },
+  {
+    "sector_name": "Sector 98",
+    "centroid": {
+      "lat": 28.536125,
+      "lng": 77.360347
+    },
+    "neighborhood_sectors": [
+      "Sector 97",
+      "Sector 99",
+      "Sector 100",
+      "Sector 105"
+    ]
+  },
+  {
+    "sector_name": "Sector 99",
+    "centroid": {
+      "lat": 28.545145,
+      "lng": 77.358891
+    },
+    "neighborhood_sectors": [
+      "Sector 45",
+      "Sector 46",
+      "Sector 47",
+      "Sector 96",
+      "Sector 97",
+      "Sector 98",
+      "Sector 100"
+    ]
+  },
+  {
+    "sector_name": "Sector 100",
+    "centroid": {
+      "lat": 28.543417,
+      "lng": 77.366549
+    },
+    "neighborhood_sectors": [
+      "Sector 46",
+      "Sector 47",
+      "Sector 97",
+      "Sector 98",
+      "Sector 99",
+      "Sector 104",
+      "Sector 107"
+    ]
+  },
+  {
+    "sector_name": "Sector 101",
+    "centroid": {
+      "lat": 28.554452,
+      "lng": 77.381368
+    },
+    "neighborhood_sectors": [
+      "Sector 47",
+      "Sector 76",
+      "Sector 78",
+      "Sector 79",
+      "Sector 102",
+      "Sector 104",
+      "Sector 107"
+    ]
+  },
+  {
+    "sector_name": "Sector 102",
+    "centroid": {
+      "lat": 28.545077,
+      "lng": 77.388148
+    },
+    "neighborhood_sectors": [
+      "Sector 79",
+      "Sector 101",
+      "Sector 104",
+      "Sector 106",
+      "Sector 107",
+      "Sector 110"
+    ]
+  },
+  {
+    "sector_name": "Sector 104",
+    "centroid": {
+      "lat": 28.539652,
+      "lng": 77.378173
+    },
+    "neighborhood_sectors": [
+      "Sector 100",
+      "Sector 101",
+      "Sector 102",
+      "Sector 105",
+      "Sector 107",
+      "Sector 108",
+      "Sector 110"
+    ]
+  },
+  {
+    "sector_name": "Sector 105",
+    "centroid": {
+      "lat": 28.531895,
+      "lng": 77.369146
+    },
+    "neighborhood_sectors": [
+      "Sector 98",
+      "Sector 104",
+      "Sector 108",
+      "Sector 128"
+    ]
+  },
+  {
+    "sector_name": "Sector 106",
+    "centroid": {
+      "lat": 28.535724,
+      "lng": 77.392951
+    },
+    "neighborhood_sectors": [
+      "Sector 82",
+      "Sector 84A",
+      "Sector 102",
+      "Sector 110"
+    ]
+  },
+  {
+    "sector_name": "Sector 107",
+    "centroid": {
+      "lat": 28.546034,
+      "lng": 77.375991
+    },
+    "neighborhood_sectors": [
+      "Sector 47",
+      "Sector 100",
+      "Sector 101",
+      "Sector 102",
+      "Sector 104"
+    ]
+  },
+  {
+    "sector_name": "Sector 108",
+    "centroid": {
+      "lat": 28.527411,
+      "lng": 77.376803
+    },
+    "neighborhood_sectors": [
+      "Sector 82",
+      "Sector 93",
+      "Sector 104",
+      "Sector 105",
+      "Sector 110",
+      "Sector 128"
+    ]
+  },
+  {
+    "sector_name": "Sector 110",
+    "centroid": {
+      "lat": 28.534257,
+      "lng": 77.384817
+    },
+    "neighborhood_sectors": [
+      "Sector 82",
+      "Sector 93",
+      "Sector 102",
+      "Sector 104",
+      "Sector 106",
+      "Sector 108"
+    ]
+  },
+  {
+    "sector_name": "Sector 112",
+    "centroid": {
+      "lat": 28.56254,
+      "lng": 77.410184
+    },
+    "neighborhood_sectors": [
+      "Sector 80",
+      "Sector 113",
+      "Sector 115"
+    ]
+  },
+  {
+    "sector_name": "Sector 113",
+    "centroid": {
+      "lat": 28.561981,
+      "lng": 77.403649
+    },
+    "neighborhood_sectors": [
+      "Sector 79",
+      "Sector 80",
+      "Sector 112",
+      "Sector 115",
+      "Sector 116"
+    ]
+  },
+  {
+    "sector_name": "Sector 115",
+    "centroid": {
+      "lat": 28.572282,
+      "lng": 77.405868
+    },
+    "neighborhood_sectors": [
+      "Sector 79",
+      "Sector 112",
+      "Sector 113",
+      "Sector 116",
+      "Sector 117",
+      "Sector 118"
+    ]
+  },
+  {
+    "sector_name": "Sector 116",
+    "centroid": {
+      "lat": 28.568253,
+      "lng": 77.397021
+    },
+    "neighborhood_sectors": [
+      "Sector 74",
+      "Sector 77",
+      "Sector 78",
+      "Sector 79",
+      "Sector 113",
+      "Sector 115",
+      "Sector 117"
+    ]
+  },
+  {
+    "sector_name": "Sector 117",
+    "centroid": {
+      "lat": 28.578149,
+      "lng": 77.396956
+    },
+    "neighborhood_sectors": [
+      "Sector 73",
+      "Sector 74",
+      "Sector 77",
+      "Sector 115",
+      "Sector 116",
+      "Sector 118",
+      "Sector 119",
+      "Sector 120"
+    ]
+  },
+  {
+    "sector_name": "Sector 118",
+    "centroid": {
+      "lat": 28.582389,
+      "lng": 77.404675
+    },
+    "neighborhood_sectors": [
+      "Sector 115",
+      "Sector 117",
+      "Sector 119",
+      "Sector 120",
+      "Sector 123"
+    ]
+  },
+  {
+    "sector_name": "Sector 119",
+    "centroid": {
+      "lat": 28.587892,
+      "lng": 77.40264
+    },
+    "neighborhood_sectors": [
+      "Sector 117",
+      "Sector 118",
+      "Sector 120",
+      "Sector 122",
+      "Sector 123"
+    ]
+  },
+  {
+    "sector_name": "Sector 120",
+    "centroid": {
+      "lat": 28.586231,
+      "lng": 77.396593
+    },
+    "neighborhood_sectors": [
+      "Sector 73",
+      "Sector 74",
+      "Sector 117",
+      "Sector 118",
+      "Sector 119",
+      "Sector 122"
+    ]
+  },
+  {
+    "sector_name": "Sector 121",
+    "centroid": {
+      "lat": 28.601136,
+      "lng": 77.397003
+    },
+    "neighborhood_sectors": [
+      "Sector 67",
+      "Sector 68",
+      "Sector 69",
+      "Sector 70",
+      "Sector 73",
+      "Sector 122",
+      "Sector 123"
+    ]
+  },
+  {
+    "sector_name": "Sector 122",
+    "centroid": {
+      "lat": 28.593104,
+      "lng": 77.397812
+    },
+    "neighborhood_sectors": [
+      "Sector 70",
+      "Sector 73",
+      "Sector 119",
+      "Sector 120",
+      "Sector 121",
+      "Sector 123"
+    ]
+  },
+  {
+    "sector_name": "Sector 123",
+    "centroid": {
+      "lat": 28.596648,
+      "lng": 77.407337
+    },
+    "neighborhood_sectors": [
+      "Sector 69",
+      "Sector 118",
+      "Sector 119",
+      "Sector 121",
+      "Sector 122"
+    ]
+  },
+  {
+    "sector_name": "Sector 124",
+    "centroid": {
+      "lat": 28.548551,
+      "lng": 77.327972
+    },
+    "neighborhood_sectors": [
+      "Sector 94",
+      "Sector 94A",
+      "Sector 125"
+    ]
+  },
+  {
+    "sector_name": "Sector 125",
+    "centroid": {
+      "lat": 28.545059,
+      "lng": 77.332247
+    },
+    "neighborhood_sectors": [
+      "Sector 94A",
+      "Sector 124",
+      "Sector 126"
+    ]
+  },
+  {
+    "sector_name": "Sector 126",
+    "centroid": {
+      "lat": 28.540026,
+      "lng": 77.340054
+    },
+    "neighborhood_sectors": [
+      "Sector 94A",
+      "Sector 96",
+      "Sector 125",
+      "Sector 127"
+    ]
+  },
+  {
+    "sector_name": "Sector 127",
+    "centroid": {
+      "lat": 28.533891,
+      "lng": 77.349117
+    },
+    "neighborhood_sectors": [
+      "Sector 96",
+      "Sector 126",
+      "Sector 128"
+    ]
+  },
+  {
+    "sector_name": "Sector 128",
+    "centroid": {
+      "lat": 28.52315,
+      "lng": 77.360259
+    },
+    "neighborhood_sectors": [
+      "Sector 105",
+      "Sector 108",
+      "Sector 127",
+      "Sector 131",
+      "Sector 132",
+      "Sector 133"
+    ]
+  },
+  {
+    "sector_name": "Sector 129",
+    "centroid": {
+      "lat": 28.506231,
+      "lng": 77.388726
+    },
+    "neighborhood_sectors": [
+      "Sector 91",
+      "Sector 130",
+      "Sector 132",
+      "Sector 134",
+      "Sector 135",
+      "Sector 136"
+    ]
+  },
+  {
+    "sector_name": "Sector 130",
+    "centroid": {
+      "lat": 28.499291,
+      "lng": 77.389788
+    },
+    "neighborhood_sectors": [
+      "Sector 129",
+      "Sector 134",
+      "Sector 135"
+    ]
+  },
+  {
+    "sector_name": "Sector 131",
+    "centroid": {
+      "lat": 28.513692,
+      "lng": 77.360415
+    },
+    "neighborhood_sectors": [
+      "Sector 128",
+      "Sector 132",
+      "Sector 133"
+    ]
+  },
+  {
+    "sector_name": "Sector 132",
+    "centroid": {
+      "lat": 28.512485,
+      "lng": 77.376877
+    },
+    "neighborhood_sectors": [
+      "Sector 128",
+      "Sector 129",
+      "Sector 131",
+      "Sector 133",
+      "Sector 134"
+    ]
+  },
+  {
+    "sector_name": "Sector 133",
+    "centroid": {
+      "lat": 28.505113,
+      "lng": 77.371815
+    },
+    "neighborhood_sectors": [
+      "Sector 128",
+      "Sector 131",
+      "Sector 132",
+      "Sector 134"
+    ]
+  },
+  {
+    "sector_name": "Sector 134",
+    "centroid": {
+      "lat": 28.504458,
+      "lng": 77.382104
+    },
+    "neighborhood_sectors": [
+      "Sector 129",
+      "Sector 130",
+      "Sector 132",
+      "Sector 133"
+    ]
+  },
+  {
+    "sector_name": "Sector 135",
+    "centroid": {
+      "lat": 28.498584,
+      "lng": 77.399489
+    },
+    "neighborhood_sectors": [
+      "Sector 91",
+      "Sector 129",
+      "Sector 130",
+      "Sector 136",
+      "Sector 168"
+    ]
+  },
+  {
+    "sector_name": "Sector 136",
+    "centroid": {
+      "lat": 28.504772,
+      "lng": 77.401832
+    },
+    "neighborhood_sectors": [
+      "Sector 91",
+      "Sector 129",
+      "Sector 135",
+      "Sector 168"
+    ]
+  },
+  {
+    "sector_name": "Sector 137",
+    "centroid": {
+      "lat": 28.509363,
+      "lng": 77.40973
+    },
+    "neighborhood_sectors": [
+      "Sector 85",
+      "Sector 90",
+      "Sector 91",
+      "Sector 140A",
+      "Sector 141",
+      "Sector 142"
+    ]
+  },
+  {
+    "sector_name": "Sector 138",
+    "centroid": {
+      "lat": 28.51782,
+      "lng": 77.417121
+    },
+    "neighborhood_sectors": [
+      "Sector 85",
+      "Sector 86",
+      "Sector 89",
+      "Sector 90",
+      "Sector 139",
+      "Sector 140",
+      "Sector 140A"
+    ]
+  },
+  {
+    "sector_name": "Sector 139",
+    "centroid": {
+      "lat": 28.521963,
+      "lng": 77.421673
+    },
+    "neighborhood_sectors": [
+      "Sector 86",
+      "Sector 89",
+      "Sector 138",
+      "Sector 139A",
+      "Sector 139B",
+      "Sector 140"
+    ]
+  },
+  {
+    "sector_name": "Sector 139A",
+    "centroid": {
+      "lat": 28.523557,
+      "lng": 77.427635
+    },
+    "neighborhood_sectors": [
+      "Sector 88",
+      "Sector 89",
+      "Sector 139",
+      "Sector 139B",
+      "Sector 140"
+    ]
+  },
+  {
+    "sector_name": "Sector 139B",
+    "centroid": {
+      "lat": 28.513587,
+      "lng": 77.426823
+    },
+    "neighborhood_sectors": [
+      "Sector 139",
+      "Sector 139A",
+      "Sector 140",
+      "Sector 140A",
+      "Sector 143"
+    ]
+  },
+  {
+    "sector_name": "Sector 140",
+    "centroid": {
+      "lat": 28.515238,
+      "lng": 77.421678
+    },
+    "neighborhood_sectors": [
+      "Sector 90",
+      "Sector 138",
+      "Sector 139",
+      "Sector 139A",
+      "Sector 139B",
+      "Sector 140A"
+    ]
+  },
+  {
+    "sector_name": "Sector 140A",
+    "centroid": {
+      "lat": 28.509768,
+      "lng": 77.421458
+    },
+    "neighborhood_sectors": [
+      "Sector 90",
+      "Sector 137",
+      "Sector 138",
+      "Sector 139B",
+      "Sector 140",
+      "Sector 141",
+      "Sector 143"
+    ]
+  },
+  {
+    "sector_name": "Sector 141",
+    "centroid": {
+      "lat": 28.505528,
+      "lng": 77.418827
+    },
+    "neighborhood_sectors": [
+      "Sector 90",
+      "Sector 137",
+      "Sector 140A",
+      "Sector 142",
+      "Sector 143",
+      "Sector 143B"
+    ]
+  },
+  {
+    "sector_name": "Sector 142",
+    "centroid": {
+      "lat": 28.50039,
+      "lng": 77.414079
+    },
+    "neighborhood_sectors": [
+      "Sector 137",
+      "Sector 141",
+      "Sector 143",
+      "Sector 143B",
+      "Sector 167",
+      "Sector 168"
+    ]
+  },
+  {
+    "sector_name": "Sector 143",
+    "centroid": {
+      "lat": 28.502125,
+      "lng": 77.425835
+    },
+    "neighborhood_sectors": [
+      "Sector 139B",
+      "Sector 140A",
+      "Sector 141",
+      "Sector 142",
+      "Sector 143A",
+      "Sector 143B"
+    ]
+  },
+  {
+    "sector_name": "Sector 143A",
+    "centroid": {
+      "lat": 28.498888,
+      "lng": 77.429142
+    },
+    "neighborhood_sectors": [
+      "Sector 143",
+      "Sector 143B",
+      "Sector 144"
+    ]
+  },
+  {
+    "sector_name": "Sector 143B",
+    "centroid": {
+      "lat": 28.495602,
+      "lng": 77.42284
+    },
+    "neighborhood_sectors": [
+      "Sector 141",
+      "Sector 142",
+      "Sector 143",
+      "Sector 143A",
+      "Sector 144",
+      "Sector 166",
+      "Sector 167",
+      "Sector 168"
+    ]
+  },
+  {
+    "sector_name": "Sector 144",
+    "centroid": {
+      "lat": 28.492697,
+      "lng": 77.434333
+    },
+    "neighborhood_sectors": [
+      "Sector 143A",
+      "Sector 143B",
+      "Sector 145",
+      "Sector 163",
+      "Sector 166",
+      "Sector 167"
+    ]
+  },
+  {
+    "sector_name": "Sector 145",
+    "centroid": {
+      "lat": 28.483761,
+      "lng": 77.447537
+    },
+    "neighborhood_sectors": [
+      "Sector 144",
+      "Sector 146",
+      "Sector 159",
+      "Sector 161",
+      "Sector 163",
+      "Sector 166"
+    ]
+  },
+  {
+    "sector_name": "Sector 146",
+    "centroid": {
+      "lat": 28.470129,
+      "lng": 77.455901
+    },
+    "neighborhood_sectors": [
+      "Sector 145",
+      "Sector 147",
+      "Sector 157",
+      "Sector 159",
+      "Sector 161"
+    ]
+  },
+  {
+    "sector_name": "Sector 147",
+    "centroid": {
+      "lat": 28.460708,
+      "lng": 77.465783
+    },
+    "neighborhood_sectors": [
+      "Sector 146",
+      "Sector 148",
+      "Sector 153",
+      "Sector 154",
+      "Sector 157"
+    ]
+  },
+  {
+    "sector_name": "Sector 148",
+    "centroid": {
+      "lat": 28.45594,
+      "lng": 77.471666
+    },
+    "neighborhood_sectors": [
+      "Sector 147",
+      "Sector 148A",
+      "Sector 153"
+    ]
+  },
+  {
+    "sector_name": "Sector 148A",
+    "centroid": {
+      "lat": 28.448204,
+      "lng": 77.479512
+    },
+    "neighborhood_sectors": [
+      "Sector 148",
+      "Sector 150",
+      "Sector 152",
+      "Sector 153"
+    ]
+  },
+  {
+    "sector_name": "Sector 149",
+    "centroid": {
+      "lat": 28.436208,
+      "lng": 77.476404
+    },
+    "neighborhood_sectors": [
+      "Sector 149A",
+      "Sector 150",
+      "Sector 151",
+      "Sector 152"
+    ]
+  },
+  {
+    "sector_name": "Sector 149A",
+    "centroid": {
+      "lat": 28.435043,
+      "lng": 77.471535
+    },
+    "neighborhood_sectors": [
+      "Sector 149",
+      "Sector 150",
+      "Sector 151"
+    ]
+  },
+  {
+    "sector_name": "Sector 150",
+    "centroid": {
+      "lat": 28.4273,
+      "lng": 77.485419
+    },
+    "neighborhood_sectors": [
+      "Sector 148A",
+      "Sector 149",
+      "Sector 149A",
+      "Sector 152"
+    ]
+  },
+  {
+    "sector_name": "Sector 151",
+    "centroid": {
+      "lat": 28.444663,
+      "lng": 77.465784
+    },
+    "neighborhood_sectors": [
+      "Sector 149",
+      "Sector 149A",
+      "Sector 152",
+      "Sector 153",
+      "Sector 154",
+      "Sector 155"
+    ]
+  },
+  {
+    "sector_name": "Sector 152",
+    "centroid": {
+      "lat": 28.443385,
+      "lng": 77.476386
+    },
+    "neighborhood_sectors": [
+      "Sector 148A",
+      "Sector 149",
+      "Sector 150",
+      "Sector 151",
+      "Sector 153"
+    ]
+  },
+  {
+    "sector_name": "Sector 153",
+    "centroid": {
+      "lat": 28.450871,
+      "lng": 77.467658
+    },
+    "neighborhood_sectors": [
+      "Sector 147",
+      "Sector 148",
+      "Sector 148A",
+      "Sector 151",
+      "Sector 152",
+      "Sector 154",
+      "Sector 155"
+    ]
+  },
+  {
+    "sector_name": "Sector 154",
+    "centroid": {
+      "lat": 28.456941,
+      "lng": 77.460664
+    },
+    "neighborhood_sectors": [
+      "Sector 147",
+      "Sector 151",
+      "Sector 153",
+      "Sector 155",
+      "Sector 156",
+      "Sector 157"
+    ]
+  },
+  {
+    "sector_name": "Sector 155",
+    "centroid": {
+      "lat": 28.452629,
+      "lng": 77.455521
+    },
+    "neighborhood_sectors": [
+      "Sector 151",
+      "Sector 153",
+      "Sector 154",
+      "Sector 156",
+      "Sector 157"
+    ]
+  },
+  {
+    "sector_name": "Sector 156",
+    "centroid": {
+      "lat": 28.456925,
+      "lng": 77.450402
+    },
+    "neighborhood_sectors": [
+      "Sector 154",
+      "Sector 155",
+      "Sector 157",
+      "Sector 158",
+      "Sector 159"
+    ]
+  },
+  {
+    "sector_name": "Sector 157",
+    "centroid": {
+      "lat": 28.46133,
+      "lng": 77.455493
+    },
+    "neighborhood_sectors": [
+      "Sector 146",
+      "Sector 147",
+      "Sector 154",
+      "Sector 155",
+      "Sector 156",
+      "Sector 158",
+      "Sector 159"
+    ]
+  },
+  {
+    "sector_name": "Sector 158",
+    "centroid": {
+      "lat": 28.460282,
+      "lng": 77.446483
+    },
+    "neighborhood_sectors": [
+      "Sector 156",
+      "Sector 157",
+      "Sector 159",
+      "Sector 160"
+    ]
+  },
+  {
+    "sector_name": "Sector 159",
+    "centroid": {
+      "lat": 28.465321,
+      "lng": 77.450262
+    },
+    "neighborhood_sectors": [
+      "Sector 145",
+      "Sector 146",
+      "Sector 156",
+      "Sector 157",
+      "Sector 158",
+      "Sector 160",
+      "Sector 161",
+      "Sector 162"
+    ]
+  },
+  {
+    "sector_name": "Sector 160",
+    "centroid": {
+      "lat": 28.462958,
+      "lng": 77.44315
+    },
+    "neighborhood_sectors": [
+      "Sector 158",
+      "Sector 159",
+      "Sector 162"
+    ]
+  },
+  {
+    "sector_name": "Sector 161",
+    "centroid": {
+      "lat": 28.472074,
+      "lng": 77.443763
+    },
+    "neighborhood_sectors": [
+      "Sector 145",
+      "Sector 146",
+      "Sector 159",
+      "Sector 162",
+      "Sector 163",
+      "Sector 164"
+    ]
+  },
+  {
+    "sector_name": "Sector 162",
+    "centroid": {
+      "lat": 28.468164,
+      "lng": 77.439286
+    },
+    "neighborhood_sectors": [
+      "Sector 159",
+      "Sector 160",
+      "Sector 161",
+      "Sector 163",
+      "Sector 164"
+    ]
+  },
+  {
+    "sector_name": "Sector 163",
+    "centroid": {
+      "lat": 28.478656,
+      "lng": 77.435619
+    },
+    "neighborhood_sectors": [
+      "Sector 144",
+      "Sector 145",
+      "Sector 161",
+      "Sector 162",
+      "Sector 164",
+      "Sector 165",
+      "Sector 166"
+    ]
+  },
+  {
+    "sector_name": "Sector 164",
+    "centroid": {
+      "lat": 28.474704,
+      "lng": 77.43115
+    },
+    "neighborhood_sectors": [
+      "Sector 161",
+      "Sector 162",
+      "Sector 163",
+      "Sector 165",
+      "Sector 166"
+    ]
+  },
+  {
+    "sector_name": "Sector 165",
+    "centroid": {
+      "lat": 28.481465,
+      "lng": 77.423342
+    },
+    "neighborhood_sectors": [
+      "Sector 163",
+      "Sector 164",
+      "Sector 166",
+      "Sector 167"
+    ]
+  },
+  {
+    "sector_name": "Sector 166",
+    "centroid": {
+      "lat": 28.48534,
+      "lng": 77.427345
+    },
+    "neighborhood_sectors": [
+      "Sector 143B",
+      "Sector 144",
+      "Sector 145",
+      "Sector 163",
+      "Sector 164",
+      "Sector 165",
+      "Sector 167"
+    ]
+  },
+  {
+    "sector_name": "Sector 167",
+    "centroid": {
+      "lat": 28.489546,
+      "lng": 77.416659
+    },
+    "neighborhood_sectors": [
+      "Sector 142",
+      "Sector 143B",
+      "Sector 144",
+      "Sector 165",
+      "Sector 166",
+      "Sector 168"
+    ]
+  },
+  {
+    "sector_name": "Sector 168",
+    "centroid": {
+      "lat": 28.494511,
+      "lng": 77.408836
+    },
+    "neighborhood_sectors": [
+      "Sector 135",
+      "Sector 136",
+      "Sector 142",
+      "Sector 143B",
+      "Sector 167"
+    ]
+  }
+]

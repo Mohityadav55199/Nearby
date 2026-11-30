@@ -1,0 +1,16 @@
+{
+  "sector_name": "Sector 24",
+  "centroid": {
+    "lat": 28.589123,
+    "lng": 77.348219
+  },
+  "neighborhood_sectors": [
+    "Sector 21A",
+    "Sector 22",
+    "Sector 23",
+    "Sector 25A",
+    "Sector 32",
+    "Sector 33",
+    "Sector 33A"
+  ]
+}

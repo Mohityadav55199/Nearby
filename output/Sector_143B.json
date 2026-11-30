@@ -1,0 +1,17 @@
+{
+  "sector_name": "Sector 143B",
+  "centroid": {
+    "lat": 28.495602,
+    "lng": 77.42284
+  },
+  "neighborhood_sectors": [
+    "Sector 141",
+    "Sector 142",
+    "Sector 143",
+    "Sector 143A",
+    "Sector 144",
+    "Sector 166",
+    "Sector 167",
+    "Sector 168"
+  ]
+}
