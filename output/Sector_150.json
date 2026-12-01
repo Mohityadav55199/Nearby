@@ -9,5 +9,41 @@
     "Sector 149",
     "Sector 149A",
     "Sector 152"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 148A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 379,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 149",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1009,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 149A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 316,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 152",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 591,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 3.566,
+  "plan_coverage": null,
+  "warnings": []
 }

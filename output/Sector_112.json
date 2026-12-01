@@ -8,5 +8,34 @@
     "Sector 80",
     "Sector 113",
     "Sector 115"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 80",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 545,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 113",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 642,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 115",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 634,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.381,
+  "plan_coverage": null,
+  "warnings": []
 }

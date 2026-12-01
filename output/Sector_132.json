@@ -10,5 +10,64 @@
     "Sector 131",
     "Sector 133",
     "Sector 134"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 128",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1182,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 129",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 313,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 131",
+      "relation": "corner",
+      "gap_m": 0,
+      "frontage_m": 30,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 133",
+      "relation": "adjacent",
+      "gap_m": 17,
+      "frontage_m": 1094,
+      "confidence": "review",
+      "blocked_by": "Sector 134"
+    },
+    {
+      "sector": "Sector 134",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 574,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [
+    {
+      "sector": "Sector 93A",
+      "relation": "across_wide_road",
+      "gap_m": 234,
+      "frontage_m": 821,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 93B",
+      "relation": "across_wide_road",
+      "gap_m": 230,
+      "frontage_m": 235,
+      "confidence": "review"
+    }
+  ],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 1.081,
+  "plan_coverage": null,
+  "warnings": []
 }

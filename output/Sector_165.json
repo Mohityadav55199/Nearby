@@ -9,5 +9,41 @@
     "Sector 164",
     "Sector 166",
     "Sector 167"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 163",
+      "relation": "corner",
+      "gap_m": 0,
+      "frontage_m": 30,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 164",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 762,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 166",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1118,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 167",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 728,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.765,
+  "plan_coverage": null,
+  "warnings": []
 }

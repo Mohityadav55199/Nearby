@@ -12,5 +12,62 @@
     "Sector 24",
     "Sector 25",
     "Sector 25A"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 10",
+      "relation": "corner",
+      "gap_m": 0,
+      "frontage_m": 30,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 12",
+      "relation": "adjacent",
+      "gap_m": 8,
+      "frontage_m": 595,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 21",
+      "relation": "adjacent",
+      "gap_m": 16,
+      "frontage_m": 529,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 22",
+      "relation": "adjacent",
+      "gap_m": 16,
+      "frontage_m": 552,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 24",
+      "relation": "corner",
+      "gap_m": 0,
+      "frontage_m": 30,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 25",
+      "relation": "corner",
+      "gap_m": 25,
+      "frontage_m": 36,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 25A",
+      "relation": "adjacent",
+      "gap_m": 19,
+      "frontage_m": 571,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.325,
+  "plan_coverage": null,
+  "warnings": []
 }

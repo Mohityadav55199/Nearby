@@ -12,5 +12,64 @@
     "Sector 39A",
     "Sector 40",
     "Sector 41"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 32",
+      "relation": "corner",
+      "gap_m": 78,
+      "frontage_m": 42,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 36",
+      "relation": "adjacent",
+      "gap_m": 57,
+      "frontage_m": 706,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 37",
+      "relation": "corner",
+      "gap_m": 56,
+      "frontage_m": 40,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 38",
+      "relation": "adjacent",
+      "gap_m": 36,
+      "frontage_m": 428,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 39A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 481,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 40",
+      "relation": "adjacent",
+      "gap_m": 17,
+      "frontage_m": 856,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 41",
+      "relation": "adjacent",
+      "gap_m": 23,
+      "frontage_m": 55,
+      "confidence": "review"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.346,
+  "plan_coverage": 0.41,
+  "warnings": [
+    "partial polygon: covers 41% of master-plan area (0.84 km2); centroid and neighbours may be off"
   ]
 }

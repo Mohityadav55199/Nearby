@@ -11,5 +11,57 @@
     "Sector 140A",
     "Sector 141",
     "Sector 142"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 85",
+      "relation": "corner",
+      "gap_m": 50,
+      "frontage_m": 42,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 90",
+      "relation": "adjacent",
+      "gap_m": 42,
+      "frontage_m": 994,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 91",
+      "relation": "adjacent",
+      "gap_m": 28,
+      "frontage_m": 376,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 140A",
+      "relation": "corner",
+      "gap_m": 24,
+      "frontage_m": 37,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 141",
+      "relation": "adjacent",
+      "gap_m": 14,
+      "frontage_m": 600,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 142",
+      "relation": "adjacent",
+      "gap_m": 7,
+      "frontage_m": 364,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.647,
+  "plan_coverage": 0.52,
+  "warnings": [
+    "partial polygon: covers 52% of master-plan area (1.245 km2); centroid and neighbours may be off"
   ]
 }

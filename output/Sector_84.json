@@ -9,5 +9,42 @@
     "Sector 84A",
     "Sector 86",
     "Sector 87"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 83",
+      "relation": "adjacent",
+      "gap_m": 26,
+      "frontage_m": 260,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 84A",
+      "relation": "adjacent",
+      "gap_m": 15,
+      "frontage_m": 921,
+      "confidence": "review",
+      "blocked_by": "Sector 87"
+    },
+    {
+      "sector": "Sector 86",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 649,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 87",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 199,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.298,
+  "plan_coverage": null,
+  "warnings": []
 }

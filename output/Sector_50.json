@@ -11,5 +11,66 @@
     "Sector 51",
     "Sector 72",
     "Sector 75"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 39A",
+      "relation": "corner",
+      "gap_m": 50,
+      "frontage_m": 40,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 41",
+      "relation": "adjacent",
+      "gap_m": 43,
+      "frontage_m": 822,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 49",
+      "relation": "adjacent",
+      "gap_m": 45,
+      "frontage_m": 331,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 51",
+      "relation": "adjacent",
+      "gap_m": 23,
+      "frontage_m": 1821,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 72",
+      "relation": "corner",
+      "gap_m": 21,
+      "frontage_m": 35,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 75",
+      "relation": "adjacent",
+      "gap_m": 10,
+      "frontage_m": 479,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [
+    {
+      "sector": "Sector 76",
+      "relation": "across_wide_road",
+      "gap_m": 401,
+      "frontage_m": 404,
+      "confidence": "review"
+    }
+  ],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 1.173,
+  "plan_coverage": 0.54,
+  "warnings": [
+    "partial polygon: covers 54% of master-plan area (2.181 km2); centroid and neighbours may be off",
+    "multi-part polygon (2 parts)"
   ]
 }

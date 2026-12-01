@@ -8,5 +8,34 @@
     "Sector 94",
     "Sector 94A",
     "Sector 125"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 94",
+      "relation": "adjacent",
+      "gap_m": 19,
+      "frontage_m": 738,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 94A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 484,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 125",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 630,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.297,
+  "plan_coverage": null,
+  "warnings": []
 }

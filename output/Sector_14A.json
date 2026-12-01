@@ -5,7 +5,45 @@
     "lng": 77.302918
   },
   "neighborhood_sectors": [
+    "Sector 14",
+    "Sector 15",
     "Sector 15A",
     "Sector 95"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 14",
+      "relation": "adjacent",
+      "gap_m": 118,
+      "frontage_m": 292,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 15",
+      "relation": "corner",
+      "gap_m": 114,
+      "frontage_m": 42,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 15A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 323,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 95",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 252,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.112,
+  "plan_coverage": null,
+  "warnings": []
 }

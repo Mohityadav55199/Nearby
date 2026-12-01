@@ -8,5 +8,38 @@
     "Sector 15A",
     "Sector 16",
     "Sector 16A"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 15A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 272,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 16",
+      "relation": "adjacent",
+      "gap_m": 82,
+      "frontage_m": 271,
+      "confidence": "review",
+      "blocked_by": "Sector 15A"
+    },
+    {
+      "sector": "Sector 16A",
+      "relation": "adjacent",
+      "gap_m": 43,
+      "frontage_m": 127,
+      "confidence": "review",
+      "blocked_by": "Sector 15A"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.075,
+  "plan_coverage": null,
+  "warnings": [
+    "overlaps Sector 15A (100% of smaller polygon)"
   ]
 }

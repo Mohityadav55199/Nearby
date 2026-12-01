@@ -6,7 +6,52 @@
   },
   "neighborhood_sectors": [
     "Sector 96",
+    "Sector 97",
+    "Sector 98",
     "Sector 126",
     "Sector 128"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 96",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 92,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 97",
+      "relation": "adjacent",
+      "gap_m": 108,
+      "frontage_m": 717,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 98",
+      "relation": "adjacent",
+      "gap_m": 115,
+      "frontage_m": 198,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 126",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 615,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 128",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1089,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.673,
+  "plan_coverage": null,
+  "warnings": []
 }

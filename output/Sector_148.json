@@ -8,5 +8,36 @@
     "Sector 147",
     "Sector 148A",
     "Sector 153"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 147",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 678,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 148A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 614,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 153",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 287,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.152,
+  "plan_coverage": 0.26,
+  "warnings": [
+    "partial polygon: covers 26% of master-plan area (0.59 km2); centroid and neighbours may be off"
   ]
 }

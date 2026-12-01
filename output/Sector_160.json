@@ -8,5 +8,34 @@
     "Sector 158",
     "Sector 159",
     "Sector 162"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 158",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 588,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 159",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 387,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 162",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 586,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.228,
+  "plan_coverage": null,
+  "warnings": []
 }

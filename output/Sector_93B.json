@@ -6,7 +6,43 @@
   },
   "neighborhood_sectors": [
     "Sector 91",
-    "Sector 93",
     "Sector 93A"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 91",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 968,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 93A",
+      "relation": "adjacent",
+      "gap_m": 32,
+      "frontage_m": 507,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [
+    {
+      "sector": "Sector 129",
+      "relation": "across_wide_road",
+      "gap_m": 221,
+      "frontage_m": 729,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 132",
+      "relation": "across_wide_road",
+      "gap_m": 230,
+      "frontage_m": 235,
+      "confidence": "review"
+    }
+  ],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.379,
+  "plan_coverage": null,
+  "warnings": []
 }

@@ -9,5 +9,41 @@
     "Sector 30",
     "Sector 37",
     "Sector 38A"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 28",
+      "relation": "adjacent",
+      "gap_m": 20,
+      "frontage_m": 833,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 30",
+      "relation": "adjacent",
+      "gap_m": 20,
+      "frontage_m": 649,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 37",
+      "relation": "adjacent",
+      "gap_m": 4,
+      "frontage_m": 713,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 38A",
+      "relation": "adjacent",
+      "gap_m": 13,
+      "frontage_m": 679,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.472,
+  "plan_coverage": null,
+  "warnings": []
 }

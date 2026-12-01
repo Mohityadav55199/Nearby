@@ -1,8 +1,8 @@
 {
   "sector_name": "Sector 6",
   "centroid": {
-    "lat": 28.592957,
-    "lng": 77.318735
+    "lat": 28.593751,
+    "lng": 77.320513
   },
   "neighborhood_sectors": [
     "Sector 1",
@@ -10,5 +10,51 @@
     "Sector 5",
     "Sector 7",
     "Sector 8"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 1",
+      "relation": "adjacent",
+      "gap_m": 18,
+      "frontage_m": 432,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 2",
+      "relation": "corner",
+      "gap_m": 34,
+      "frontage_m": 37,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 5",
+      "relation": "adjacent",
+      "gap_m": 18,
+      "frontage_m": 836,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 7",
+      "relation": "adjacent",
+      "gap_m": 15,
+      "frontage_m": 848,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 8",
+      "relation": "adjacent",
+      "gap_m": 14,
+      "frontage_m": 435,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "point_on_surface",
+  "polygon_area_km2": 0.303,
+  "plan_coverage": 0.62,
+  "warnings": [
+    "geometric centroid falls outside the sector; used an interior point",
+    "multi-part polygon (2 parts)"
   ]
 }

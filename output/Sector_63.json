@@ -10,5 +10,50 @@
     "Sector 64",
     "Sector 65",
     "Sector 69"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 62",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1833,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 63A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 473,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 64",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 647,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 65",
+      "relation": "adjacent",
+      "gap_m": 21,
+      "frontage_m": 970,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 69",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 512,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 3.848,
+  "plan_coverage": null,
+  "warnings": [
+    "overlaps Sector 64 (22% of smaller polygon)"
   ]
 }

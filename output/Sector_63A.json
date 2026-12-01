@@ -7,5 +7,27 @@
   "neighborhood_sectors": [
     "Sector 63",
     "Sector 69"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 63",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 473,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 69",
+      "relation": "adjacent",
+      "gap_m": 12,
+      "frontage_m": 91,
+      "confidence": "review"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.393,
+  "plan_coverage": null,
+  "warnings": []
 }

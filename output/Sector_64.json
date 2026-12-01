@@ -5,10 +5,64 @@
     "lng": 77.377156
   },
   "neighborhood_sectors": [
+    "Sector 59",
     "Sector 62",
     "Sector 63",
     "Sector 65",
     "Sector 66",
     "Sector 67"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 59",
+      "relation": "corner",
+      "gap_m": 121,
+      "frontage_m": 41,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 62",
+      "relation": "adjacent",
+      "gap_m": 74,
+      "frontage_m": 686,
+      "confidence": "review",
+      "blocked_by": "Sector 63"
+    },
+    {
+      "sector": "Sector 63",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 647,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 65",
+      "relation": "adjacent",
+      "gap_m": 22,
+      "frontage_m": 511,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 66",
+      "relation": "adjacent",
+      "gap_m": 12,
+      "frontage_m": 170,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 67",
+      "relation": "corner",
+      "gap_m": 31,
+      "frontage_m": 36,
+      "confidence": "review"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.432,
+  "plan_coverage": null,
+  "warnings": [
+    "overlaps Sector 63 (22% of smaller polygon)"
   ]
 }

@@ -8,5 +8,34 @@
     "Sector 143",
     "Sector 143B",
     "Sector 144"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 143",
+      "relation": "adjacent",
+      "gap_m": 1,
+      "frontage_m": 599,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 143B",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 482,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 144",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 648,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.257,
+  "plan_coverage": null,
+  "warnings": []
 }

@@ -9,7 +9,49 @@
     "Sector 24",
     "Sector 33",
     "Sector 33A",
-    "Sector 53",
     "Sector 54"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 22",
+      "relation": "adjacent",
+      "gap_m": 24,
+      "frontage_m": 337,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 24",
+      "relation": "adjacent",
+      "gap_m": 72,
+      "frontage_m": 131,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 33",
+      "relation": "adjacent",
+      "gap_m": 43,
+      "frontage_m": 571,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 33A",
+      "relation": "corner",
+      "gap_m": 54,
+      "frontage_m": 42,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 54",
+      "relation": "adjacent",
+      "gap_m": 15,
+      "frontage_m": 553,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.257,
+  "plan_coverage": null,
+  "warnings": []
 }

@@ -10,5 +10,48 @@
     "Sector 163",
     "Sector 165",
     "Sector 166"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 161",
+      "relation": "corner",
+      "gap_m": 0,
+      "frontage_m": 30,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 162",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 734,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 163",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1114,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 165",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 762,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 166",
+      "relation": "corner",
+      "gap_m": 0,
+      "frontage_m": 30,
+      "confidence": "review"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.769,
+  "plan_coverage": null,
+  "warnings": []
 }

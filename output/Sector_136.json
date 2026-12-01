@@ -9,5 +9,41 @@
     "Sector 129",
     "Sector 135",
     "Sector 168"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 91",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1026,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 129",
+      "relation": "corner",
+      "gap_m": 0,
+      "frontage_m": 30,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 135",
+      "relation": "adjacent",
+      "gap_m": 8,
+      "frontage_m": 1084,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 168",
+      "relation": "corner",
+      "gap_m": 52,
+      "frontage_m": 48,
+      "confidence": "review"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.701,
+  "plan_coverage": null,
+  "warnings": []
 }

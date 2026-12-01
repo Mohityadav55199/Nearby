@@ -6,10 +6,47 @@
   },
   "neighborhood_sectors": [
     "Sector 73",
-    "Sector 74",
     "Sector 117",
-    "Sector 118",
     "Sector 119",
     "Sector 122"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 73",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 309,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 117",
+      "relation": "adjacent",
+      "gap_m": 3,
+      "frontage_m": 485,
+      "confidence": "review",
+      "blocked_by": "Sector 73"
+    },
+    {
+      "sector": "Sector 119",
+      "relation": "adjacent",
+      "gap_m": 4,
+      "frontage_m": 568,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 122",
+      "relation": "adjacent",
+      "gap_m": 27,
+      "frontage_m": 492,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.249,
+  "plan_coverage": 0.5,
+  "warnings": [
+    "partial polygon: covers 50% of master-plan area (0.499 km2); centroid and neighbours may be off"
   ]
 }

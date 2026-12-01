@@ -14,5 +14,76 @@
     "Sector 49",
     "Sector 50",
     "Sector 51"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 39",
+      "relation": "adjacent",
+      "gap_m": 23,
+      "frontage_m": 55,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 39A",
+      "relation": "adjacent",
+      "gap_m": 22,
+      "frontage_m": 480,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 40",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 836,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 42",
+      "relation": "adjacent",
+      "gap_m": 36,
+      "frontage_m": 737,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 43",
+      "relation": "corner",
+      "gap_m": 78,
+      "frontage_m": 39,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 48",
+      "relation": "corner",
+      "gap_m": 56,
+      "frontage_m": 39,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 49",
+      "relation": "adjacent",
+      "gap_m": 25,
+      "frontage_m": 514,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 50",
+      "relation": "adjacent",
+      "gap_m": 43,
+      "frontage_m": 822,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 51",
+      "relation": "corner",
+      "gap_m": 53,
+      "frontage_m": 38,
+      "confidence": "review"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.58,
+  "plan_coverage": null,
+  "warnings": []
 }

@@ -1,0 +1,6 @@
+{
+  "_help": "Pairs checked by hand on a map. Fill from output/review_pairs.csv, then rerun find_neighbours.py. 'confirm' = auto decision is right, 'add' = they ARE neighbours, 'remove' = they are NOT. Items: [\"Sector 2\", \"Sector 4\"] or {\"pair\": [\"Sector 2\", \"Sector 4\"], \"note\": \"why\"}.",
+  "confirm": [],
+  "add": [],
+  "remove": []
+}

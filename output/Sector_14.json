@@ -7,6 +7,51 @@
   "neighborhood_sectors": [
     "Sector 1",
     "Sector 2",
-    "Sector 15"
-  ]
+    "Sector 14A",
+    "Sector 15",
+    "Sector 15A"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 1",
+      "relation": "adjacent",
+      "gap_m": 32,
+      "frontage_m": 379,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 2",
+      "relation": "corner",
+      "gap_m": 57,
+      "frontage_m": 39,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 14A",
+      "relation": "adjacent",
+      "gap_m": 118,
+      "frontage_m": 292,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 15",
+      "relation": "adjacent",
+      "gap_m": 38,
+      "frontage_m": 325,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 15A",
+      "relation": "adjacent",
+      "gap_m": 127,
+      "frontage_m": 81,
+      "confidence": "review"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.164,
+  "plan_coverage": null,
+  "warnings": []
 }

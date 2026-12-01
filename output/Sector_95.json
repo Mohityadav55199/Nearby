@@ -10,5 +10,56 @@
     "Sector 16A",
     "Sector 38A",
     "Sector 94"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 14A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 252,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 15A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1234,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 16A",
+      "relation": "adjacent",
+      "gap_m": 29,
+      "frontage_m": 817,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 38A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1446,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 94",
+      "relation": "adjacent",
+      "gap_m": 34,
+      "frontage_m": 341,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [
+    {
+      "sector": "Sector 94A",
+      "relation": "across_wide_road",
+      "gap_m": 179,
+      "frontage_m": 109,
+      "confidence": "review"
+    }
+  ],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 1.314,
+  "plan_coverage": null,
+  "warnings": []
 }

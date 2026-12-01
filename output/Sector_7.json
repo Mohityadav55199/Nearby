@@ -8,5 +8,34 @@
     "Sector 1",
     "Sector 6",
     "Sector 8"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 1",
+      "relation": "adjacent",
+      "gap_m": 17,
+      "frontage_m": 302,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 6",
+      "relation": "adjacent",
+      "gap_m": 15,
+      "frontage_m": 848,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 8",
+      "relation": "adjacent",
+      "gap_m": 23,
+      "frontage_m": 140,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.216,
+  "plan_coverage": null,
+  "warnings": []
 }

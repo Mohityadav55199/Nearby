@@ -6,10 +6,70 @@
   },
   "neighborhood_sectors": [
     "Sector 79",
+    "Sector 81",
     "Sector 101",
     "Sector 104",
     "Sector 106",
     "Sector 107",
     "Sector 110"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 79",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 185,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 81",
+      "relation": "adjacent",
+      "gap_m": 134,
+      "frontage_m": 259,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 101",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1095,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 104",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1028,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 106",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 450,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 107",
+      "relation": "adjacent",
+      "gap_m": 25,
+      "frontage_m": 122,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 110",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 643,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 1.065,
+  "plan_coverage": 0.59,
+  "warnings": [
+    "partial polygon: covers 59% of master-plan area (1.81 km2); centroid and neighbours may be off"
   ]
 }

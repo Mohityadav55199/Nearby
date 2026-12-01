@@ -9,5 +9,41 @@
     "Sector 12",
     "Sector 22",
     "Sector 55"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 11",
+      "relation": "adjacent",
+      "gap_m": 39,
+      "frontage_m": 408,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 12",
+      "relation": "adjacent",
+      "gap_m": 38,
+      "frontage_m": 295,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 22",
+      "relation": "adjacent",
+      "gap_m": 34,
+      "frontage_m": 163,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 55",
+      "relation": "adjacent",
+      "gap_m": 27,
+      "frontage_m": 971,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.408,
+  "plan_coverage": null,
+  "warnings": []
 }

@@ -10,5 +10,58 @@
     "Sector 27",
     "Sector 28",
     "Sector 38A"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 17",
+      "relation": "adjacent",
+      "gap_m": 23,
+      "frontage_m": 458,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 19",
+      "relation": "corner",
+      "gap_m": 44,
+      "frontage_m": 40,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 27",
+      "relation": "adjacent",
+      "gap_m": 27,
+      "frontage_m": 542,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 28",
+      "relation": "corner",
+      "gap_m": 77,
+      "frontage_m": 42,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 38A",
+      "relation": "adjacent",
+      "gap_m": 12,
+      "frontage_m": 495,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [
+    {
+      "sector": "Sector 16A",
+      "relation": "across_wide_road",
+      "gap_m": 164,
+      "frontage_m": 132,
+      "confidence": "review"
+    }
+  ],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.248,
+  "plan_coverage": 0.47,
+  "warnings": [
+    "partial polygon: covers 47% of master-plan area (0.528 km2); centroid and neighbours may be off"
   ]
 }

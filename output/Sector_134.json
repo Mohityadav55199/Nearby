@@ -9,5 +9,41 @@
     "Sector 130",
     "Sector 132",
     "Sector 133"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 129",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1012,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 130",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 734,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 132",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 574,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 133",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 563,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.725,
+  "plan_coverage": null,
+  "warnings": []
 }

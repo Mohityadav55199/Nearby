@@ -11,5 +11,55 @@
     "Sector 143B",
     "Sector 167",
     "Sector 168"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 137",
+      "relation": "adjacent",
+      "gap_m": 7,
+      "frontage_m": 364,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 141",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1018,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 143",
+      "relation": "corner",
+      "gap_m": 49,
+      "frontage_m": 36,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 143B",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 812,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 167",
+      "relation": "corner",
+      "gap_m": 0,
+      "frontage_m": 33,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 168",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 956,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.808,
+  "plan_coverage": null,
+  "warnings": []
 }

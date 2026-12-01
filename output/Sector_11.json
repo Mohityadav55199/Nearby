@@ -9,5 +9,41 @@
     "Sector 10",
     "Sector 12",
     "Sector 56"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 8",
+      "relation": "adjacent",
+      "gap_m": 18,
+      "frontage_m": 744,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 10",
+      "relation": "corner",
+      "gap_m": 21,
+      "frontage_m": 41,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 12",
+      "relation": "adjacent",
+      "gap_m": 14,
+      "frontage_m": 1035,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 56",
+      "relation": "adjacent",
+      "gap_m": 39,
+      "frontage_m": 408,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.614,
+  "plan_coverage": null,
+  "warnings": []
 }

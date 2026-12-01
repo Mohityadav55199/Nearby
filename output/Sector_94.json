@@ -8,5 +8,51 @@
     "Sector 94A",
     "Sector 95",
     "Sector 124"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 94A",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 396,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 95",
+      "relation": "adjacent",
+      "gap_m": 34,
+      "frontage_m": 341,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 124",
+      "relation": "adjacent",
+      "gap_m": 19,
+      "frontage_m": 738,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [
+    {
+      "sector": "Sector 38A",
+      "relation": "across_wide_road",
+      "gap_m": 280,
+      "frontage_m": 362,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 44",
+      "relation": "across_wide_road",
+      "gap_m": 218,
+      "frontage_m": 421,
+      "confidence": "review"
+    }
+  ],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.378,
+  "plan_coverage": 0.42,
+  "warnings": [
+    "partial polygon: covers 42% of master-plan area (0.91 km2); centroid and neighbours may be off"
   ]
 }

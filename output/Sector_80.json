@@ -9,5 +9,41 @@
     "Sector 81",
     "Sector 112",
     "Sector 113"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 79",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 988,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 81",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 2132,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 112",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 545,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 113",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 909,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 1.641,
+  "plan_coverage": null,
+  "warnings": []
 }

@@ -11,5 +11,55 @@
     "Sector 104",
     "Sector 106",
     "Sector 108"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 82",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1141,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 93",
+      "relation": "corner",
+      "gap_m": 31,
+      "frontage_m": 37,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 102",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 643,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 104",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 1926,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 106",
+      "relation": "adjacent",
+      "gap_m": 0,
+      "frontage_m": 148,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 108",
+      "relation": "adjacent",
+      "gap_m": 20,
+      "frontage_m": 746,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.715,
+  "plan_coverage": null,
+  "warnings": []
 }

@@ -8,5 +8,56 @@
     "Sector 91",
     "Sector 93",
     "Sector 93B"
-  ]
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 91",
+      "relation": "corner",
+      "gap_m": 7,
+      "frontage_m": 33,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 93",
+      "relation": "adjacent",
+      "gap_m": 39,
+      "frontage_m": 719,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 93B",
+      "relation": "adjacent",
+      "gap_m": 32,
+      "frontage_m": 507,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [
+    {
+      "sector": "Sector 128",
+      "relation": "across_wide_road",
+      "gap_m": 441,
+      "frontage_m": 323,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 129",
+      "relation": "across_wide_road",
+      "gap_m": 238,
+      "frontage_m": 199,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 132",
+      "relation": "across_wide_road",
+      "gap_m": 234,
+      "frontage_m": 821,
+      "confidence": "review"
+    }
+  ],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.287,
+  "plan_coverage": null,
+  "warnings": []
 }

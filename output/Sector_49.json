@@ -9,5 +9,43 @@
     "Sector 42",
     "Sector 48",
     "Sector 50"
+  ],
+  "neighbours": [
+    {
+      "sector": "Sector 41",
+      "relation": "adjacent",
+      "gap_m": 25,
+      "frontage_m": 514,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 42",
+      "relation": "corner",
+      "gap_m": 70,
+      "frontage_m": 39,
+      "confidence": "review"
+    },
+    {
+      "sector": "Sector 48",
+      "relation": "adjacent",
+      "gap_m": 39,
+      "frontage_m": 259,
+      "confidence": "high"
+    },
+    {
+      "sector": "Sector 50",
+      "relation": "adjacent",
+      "gap_m": 45,
+      "frontage_m": 331,
+      "confidence": "high"
+    }
+  ],
+  "possible_neighbours": [],
+  "neighbour_method": "polygon",
+  "centroid_method": "centroid",
+  "polygon_area_km2": 0.169,
+  "plan_coverage": 0.08,
+  "warnings": [
+    "partial polygon: covers 8% of master-plan area (2.183 km2); centroid and neighbours may be off"
   ]
 }
