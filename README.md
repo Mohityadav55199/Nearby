@@ -12,6 +12,9 @@ Finds the neighbour sectors of every Noida sector from OpenStreetMap polygons, p
 - `output/review_pairs.csv` - pairs that still need a human check on a map, with Google Maps links
 - `neighbour_overrides.json` - pairs verified by hand (confirm / add / remove); applied on every build
 - `nearby_search.py` - search pipeline, importable by other services
+- `infrastructure.py` - Task 2: scores 16 infrastructure categories for every sector (free data)
+- `output/infrastructure_scores.csv` - all scores in one table (sector x category)
+- `data/` - downloaded source data (not in git, created by infrastructure.py)
 - `tests/test_neighbours.py` - tests
 
 ## Setup
@@ -129,6 +132,75 @@ search_nearby("flats in sector 150", my_search, min_results=10)
 For a sector not in the data (13, 103, 109, 111, 114), Google Places gives its location and the 5 closest sectors are returned, by **distance to the sector boundary**, not centroid. Sector sizes range from 0.08 km² to 4.3 km², so the closest centroid is the wrong sector for 21% of locations.
 
 Google's result is used only if the address has that exact sector (Sector 3 does not match Sector 30, 103 or 3A), says "Noida", and is inside Noida. Results are cached; network errors are not cached so the next call tries again.
+
+
+## Task 2: infrastructure assessment
+
+```
+python find_neighbours.py     # step 1: neighbours
+python infrastructure.py      # step 2: adds infrastructure_assessment to the same files
+```
+
+Run them in this order: `find_neighbours.py` rewrites `all_sectors.json`, so run `infrastructure.py` again after it. The first run downloads data into `data/`, which takes a few minutes. Later runs take about 30 seconds. Delete `data/` to download fresh data.
+
+Every sector gets 16 categories:
+
+```json
+"infrastructure_assessment": {
+  "mobility_transport": {
+    "score": 3,
+    "available_infrastructure": ["Nearest metro station: Noida Sector 148, 0.8 km from the sector", "..."],
+    "gaps": ["Metro station is far: 2.5 km away on average", "..."],
+    "evidence": {"metro_station_avg_km": 2.47, "bus_stop_per_km2": 0.0, "road_km_per_km2": 10.4},
+    "confidence": "medium",
+    "sources": ["openstreetmap"],
+    "note": "Traffic congestion is not included ..."
+  }
+}
+```
+
+### Free data sources
+
+| Source | Gives | Key needed |
+|---|---|---|
+| OpenStreetMap (Overpass API) | Hospitals, schools, metro, bus stops, police, banks, parks, roads, land use | No |
+| ESA WorldCover 2021 (10 m satellite map) | % built up, trees, grass, cropland and water per sector | No |
+| Ookla Open Data (latest quarter) | Mobile and home internet speed and latency | No |
+
+### How a score is made
+
+1. Each category has 1 to 5 measurements, for example the average distance from points across the sector to the nearest hospital, bus stops per km², % green cover or average mobile download speed.
+2. Each measurement becomes 0 to 1 using a fixed "poor" and "good" value (see `categories` in `infrastructure.py`). The values are the same for every sector, so scores can be compared.
+3. Score = 1 + 9 × the average, rounded, giving 1 to 10.
+4. A measurement below 0.4 becomes a gap, with the real number in the text.
+
+The average distance is measured from points spaced 150 m apart across the whole sector, so a big sector isn't judged only by its edge.
+
+### Confidence
+
+- **High:** telecom (real speed tests), environment and agriculture (satellite).
+- **Medium:** OpenStreetMap facilities that are mapped fairly well (transport, health, education, sports, banks, tourism, housing, industry).
+- **Low:** water, sanitation, electricity, safety and government. OpenStreetMap has few of these facilities, and supply quality (water hours, sewer connections, power cuts, crime) is not in any free per-sector data.
+
+### Accuracy checks
+
+- **Metro:** OpenStreetMap has 32 of the 33 open Noida metro stations (all 12 Blue Line, 20 of 21 Aqua Line; Sector 50 is missing). Planned and under-construction stations are skipped.
+- **Satellite land cover:** ESA reports about 77% overall accuracy for WorldCover 2021 worldwide. It is averaged over a whole sector, so small pixel errors mostly cancel out.
+- **Internet:** the median sector has about 830 speed tests. 6 sectors have fewer than 20 (marked medium confidence), and Sector 164 has none (score null, "no data").
+- **Roads:** roads on a sector's border count too (30 m outside), because border roads run in the gap between sector shapes.
+- **Industry:** scored on industrial land use only, because OpenStreetMap maps very few single factories.
+
+A missing facility in OpenStreetMap can mean "not mapped" rather than "not there". For example, it shows no police station near Sector 150. Google Places (paid) fixes most of this.
+
+### Paid or key-based data (not used yet)
+
+| Data | Improves | Cost |
+|---|---|---|
+| Google Places API | Complete lists of hospitals, clinics, schools, banks, ATMs, police and government offices, with ratings | Paid per call, with a monthly free allowance; about 5-9k calls for all sectors |
+| TomTom Traffic or Google Routes API | Traffic congestion for mobility | TomTom has a free daily allowance with a key; Google is paid |
+| OpenAQ API | Air quality for environment | Free key, but only a few stations in Noida |
+| NASA night lights (VIIRS) | How developed and lit an area is | Free, needs an Earthdata login |
+| Noida Authority, UPPCL, UP Police | Water supply, sewer, power cuts, crime | Not available as an API; official data or an RTI request |
 
 ## Tests
 

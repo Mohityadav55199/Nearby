@@ -72,5 +72,315 @@
   "warnings": [
     "partial polygon: covers 54% of master-plan area (2.181 km2); centroid and neighbours may be off",
     "multi-part polygon (2 parts)"
-  ]
+  ],
+  "infrastructure_assessment": {
+    "mobility_transport": {
+      "score": 8,
+      "available_infrastructure": [
+        "Nearest metro station: Rainbow Metro Station, 0.1 km from the sector",
+        "Nearest bus stop: Noida Sector 34/51, 0.5 km from the sector",
+        "Nearest fuel station: HP, 0.5 km from the sector",
+        "Nearest EV charging point (no name on map): 0.6 km from the sector",
+        "Nearest parking: Noida City Centre Metro Station Car Park, 0.6 km from the sector",
+        "Road network: 25.3 km of road per km2"
+      ],
+      "gaps": [
+        "Few bus stops: 0.4 per km2"
+      ],
+      "evidence": {
+        "metro_station_avg_km": 0.78,
+        "bus_stop_per_km2": 0.45,
+        "road_km_per_km2": 25.3,
+        "major_road_avg_km": 0.66,
+        "fuel_avg_km": 1.06
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Traffic congestion is not included (needs a traffic API such as TomTom or Google Routes)."
+    },
+    "healthcare": {
+      "score": 8,
+      "available_infrastructure": [
+        "1 x hospital in the sector: Neo Multi Speciality Hospital",
+        "1 x clinic / doctor in the sector: NARAYAN'S ORTHOPAEDIC CLINIC",
+        "Nearest pharmacy (no name on map): 1.0 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "hospital_avg_km": 0.52,
+        "clinic_avg_km": 0.56,
+        "pharmacy_avg_km": 1.54
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "OpenStreetMap misses some clinics and pharmacies; Google Places would be more complete."
+    },
+    "education": {
+      "score": 8,
+      "available_infrastructure": [
+        "1 x school in the sector: Kothari International School",
+        "Nearest library: JVCC Library, 2.7 km from the sector"
+      ],
+      "gaps": [
+        "No college / university found within 3 km of the sector"
+      ],
+      "evidence": {
+        "school_avg_km": 0.71,
+        "college_avg_km": 4.37,
+        "library_avg_km": 3.43
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "sanitation_sewage": {
+      "score": 7,
+      "available_infrastructure": [
+        "Nearest public toilet (no name on map): 0.5 km from the sector",
+        "Nearest sewage treatment plant (no name on map): 0.2 km from the sector"
+      ],
+      "gaps": [
+        "Waste / recycling point is far: 4.9 km away on average",
+        "No waste / recycling point found within 3 km of the sector"
+      ],
+      "evidence": {
+        "toilet_avg_km": 0.93,
+        "waste_avg_km": 4.88,
+        "sewage_plant_avg_km": 0.82
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Sewer connections and drain quality are not in free data (needs Noida Authority data)."
+    },
+    "water_supply": {
+      "score": 6,
+      "available_infrastructure": [
+        "1 x water tank / water works in the sector"
+      ],
+      "gaps": [
+        "Public drinking water point is far: 4.4 km away on average",
+        "No drinking water point found within 3 km of the sector"
+      ],
+      "evidence": {
+        "water_facility_avg_km": 0.6,
+        "drinking_water_avg_km": 4.37
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Supply hours and water quality are not in free data (needs Noida Authority Jal department data)."
+    },
+    "safety_police": {
+      "score": 7,
+      "available_infrastructure": [
+        "Nearest police station (no name on map): 0.7 km from the sector"
+      ],
+      "gaps": [
+        "Fire station is far: 6.1 km away on average",
+        "No fire station found within 3 km of the sector"
+      ],
+      "evidence": {
+        "police_avg_km": 1.48,
+        "fire_station_avg_km": 6.13
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Crime numbers are not published per sector (needs UP Police data)."
+    },
+    "electricity_power": {
+      "score": 8,
+      "available_infrastructure": [
+        "Nearest power substation: Sector 47, 1.6 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "substation_avg_km": 2.18,
+        "built_up_pct": 71.2
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap",
+        "esa_worldcover"
+      ],
+      "note": "Power cuts and supply hours are not in free data (needs UPPCL data)."
+    },
+    "telecom_digital": {
+      "score": 9,
+      "available_infrastructure": [
+        "Mobile internet: 159 Mbps average download (245 speed tests, 2026 Q3)",
+        "Home internet: 127 Mbps average download (1861 speed tests, 2026 Q3)"
+      ],
+      "gaps": [
+        "No telecom tower found within 3 km of the sector"
+      ],
+      "evidence": {
+        "mobile_mbps": 158.6,
+        "fixed_mbps": 126.8,
+        "mobile_latency_ms": 23.9
+      },
+      "confidence": "high",
+      "sources": [
+        "ookla_open_data",
+        "openstreetmap"
+      ]
+    },
+    "housing_residential": {
+      "score": 10,
+      "available_infrastructure": [
+        "Land cover: 71% built up, 27% green, 1% cropland, 0% water"
+      ],
+      "gaps": [],
+      "evidence": {
+        "built_up_pct": 71.2,
+        "residential_landuse_pct": 100.0,
+        "park_avg_km": 0.09
+      },
+      "confidence": "medium",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "Housing prices and occupancy are not in free data."
+    },
+    "industry_manufacturing": {
+      "score": 1,
+      "available_infrastructure": [
+        "Nearest factory / works (no name on map): 1.9 km from the sector"
+      ],
+      "gaps": [
+        "Little or no industrial area: 0% of the sector"
+      ],
+      "evidence": {
+        "industrial_landuse_pct": 0.0
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "A low score means the sector is not an industrial area, which is normal for residential sectors."
+    },
+    "environment_ecology": {
+      "score": 9,
+      "available_infrastructure": [
+        "18 x park / garden in the sector: Meghdootam Park",
+        "Land cover: 71% built up, 27% green, 1% cropland, 0% water"
+      ],
+      "gaps": [],
+      "evidence": {
+        "green_cover_pct": 27.1,
+        "park_area_pct": 14.6,
+        "park_avg_km": 0.09
+      },
+      "confidence": "high",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "Air quality is not included (OpenAQ has a free key but only a few stations in Noida)."
+    },
+    "sports_recreation": {
+      "score": 9,
+      "available_infrastructure": [
+        "Nearest sports facility (no name on map): 1.0 km from the sector",
+        "18 x park / garden in the sector: Meghdootam Park",
+        "Nearest playground (no name on map): 0.8 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "sports_avg_km": 1.31,
+        "park_avg_km": 0.09,
+        "playground_avg_km": 1.35
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "tourism_culture": {
+      "score": 9,
+      "available_infrastructure": [
+        "Nearest tourist place / museum: Stupa 18, 2.9 km from the sector",
+        "Nearest cinema / theatre / community centre: PVR Logix, 0.8 km from the sector",
+        "Nearest shopping mall: Bhutani City Center 32, 0.7 km from the sector",
+        "Nearest hotel: Royal Ashray, 1.5 km from the sector",
+        "Nearest place of worship (no name on map): 0.9 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "culture_avg_km": 1.38,
+        "mall_avg_km": 1.48,
+        "tourism_avg_km": 3.66,
+        "hotel_avg_km": 2.24
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "agriculture_rural": {
+      "score": 1,
+      "available_infrastructure": [
+        "Land cover: 71% built up, 27% green, 1% cropland, 0% water"
+      ],
+      "gaps": [
+        "Little farmland: 1% cropland",
+        "Little mapped farmland: 0% of the sector"
+      ],
+      "evidence": {
+        "cropland_pct": 1.5,
+        "farmland_landuse_pct": 0.0
+      },
+      "confidence": "high",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "A low score is normal for city sectors; it means little farming, not a problem."
+    },
+    "government_admin": {
+      "score": 9,
+      "available_infrastructure": [
+        "Nearest government office / court: Regional Transport Office, 1.8 km from the sector",
+        "Nearest post office: Sector 41 Post Office, 0.2 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "government_avg_km": 2.29,
+        "post_office_avg_km": 1.07
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Few government offices are mapped in OpenStreetMap."
+    },
+    "financial_banking": {
+      "score": 8,
+      "available_infrastructure": [
+        "3 x bank in the sector: ICICI Bank, IDFC First Bank, Kotak Mahindra Bank",
+        "1 x ATM in the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "bank_avg_km": 0.74,
+        "atm_avg_km": 0.73,
+        "bank_atm_per_km2": 1.56
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "OpenStreetMap misses many ATMs; Google Places would be more complete."
+    }
+  }
 }

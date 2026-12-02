@@ -62,5 +62,314 @@
   "centroid_method": "centroid",
   "polygon_area_km2": 4.268,
   "plan_coverage": null,
-  "warnings": []
+  "warnings": [],
+  "infrastructure_assessment": {
+    "mobility_transport": {
+      "score": 7,
+      "available_infrastructure": [
+        "Nearest metro station: Noida Sector 62, just at the sector edge",
+        "5 x bus stop in the sector: Fortis Hospital, Sector 62",
+        "Nearest fuel station: Indian Oil, 0.1 km from the sector",
+        "6 x parking in the sector",
+        "Road network: 16.7 km of road per km2"
+      ],
+      "gaps": [
+        "No EV charging point found within 3 km of the sector"
+      ],
+      "evidence": {
+        "metro_station_avg_km": 1.0,
+        "bus_stop_per_km2": 1.94,
+        "road_km_per_km2": 16.7,
+        "major_road_avg_km": 0.65,
+        "fuel_avg_km": 1.11
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Traffic congestion is not included (needs a traffic API such as TomTom or Google Routes)."
+    },
+    "healthcare": {
+      "score": 8,
+      "available_infrastructure": [
+        "1 x hospital in the sector: Fortis Hospital",
+        "Nearest clinic / doctor: Om Arpan Nursing Home, 0.3 km from the sector",
+        "Nearest pharmacy (no name on map): 0.3 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "hospital_avg_km": 0.76,
+        "clinic_avg_km": 1.02,
+        "pharmacy_avg_km": 1.37
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "OpenStreetMap misses some clinics and pharmacies; Google Places would be more complete."
+    },
+    "education": {
+      "score": 10,
+      "available_infrastructure": [
+        "1 x school in the sector: Mohan International School",
+        "6 x college / university in the sector: CDAC, IIM Lucknow Noida Campus, Indian Academy of Highway Engineers, Jaypee Business School, Noida, Jaypee Institute of Information Technology, Noida and 1 more",
+        "1 x library in the sector: JSS Library"
+      ],
+      "gaps": [],
+      "evidence": {
+        "school_avg_km": 0.71,
+        "college_avg_km": 0.52,
+        "library_avg_km": 1.27
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "sanitation_sewage": {
+      "score": 8,
+      "available_infrastructure": [
+        "2 x public toilet in the sector",
+        "Nearest waste / recycling point (no name on map): 1.8 km from the sector",
+        "Nearest sewage treatment plant: Sewage Treatment Plant, 1.6 km from the sector"
+      ],
+      "gaps": [
+        "Waste / recycling point is far: 3.2 km away on average"
+      ],
+      "evidence": {
+        "toilet_avg_km": 0.75,
+        "waste_avg_km": 3.21,
+        "sewage_plant_avg_km": 2.5
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Sewer connections and drain quality are not in free data (needs Noida Authority data)."
+    },
+    "water_supply": {
+      "score": 6,
+      "available_infrastructure": [
+        "1 x water tank / water works in the sector"
+      ],
+      "gaps": [
+        "Public drinking water point is far: 4.6 km away on average",
+        "No drinking water point found within 3 km of the sector"
+      ],
+      "evidence": {
+        "water_facility_avg_km": 0.83,
+        "drinking_water_avg_km": 4.64
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Supply hours and water quality are not in free data (needs Noida Authority Jal department data)."
+    },
+    "safety_police": {
+      "score": 9,
+      "available_infrastructure": [
+        "Nearest police station: Shipra Police station, 0.8 km from the sector",
+        "Nearest fire station (no name on map): 1.8 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "police_avg_km": 2.02,
+        "fire_station_avg_km": 2.82
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Crime numbers are not published per sector (needs UP Police data)."
+    },
+    "electricity_power": {
+      "score": 10,
+      "available_infrastructure": [
+        "Nearest power substation (no name on map): 0.1 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "substation_avg_km": 0.9,
+        "built_up_pct": 69.0
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap",
+        "esa_worldcover"
+      ],
+      "note": "Power cuts and supply hours are not in free data (needs UPPCL data)."
+    },
+    "telecom_digital": {
+      "score": 8,
+      "available_infrastructure": [
+        "Nearest telecom tower (no name on map): just at the sector edge",
+        "Mobile internet: 117 Mbps average download (2348 speed tests, 2026 Q3)",
+        "Home internet: 118 Mbps average download (4946 speed tests, 2026 Q3)"
+      ],
+      "gaps": [],
+      "evidence": {
+        "mobile_mbps": 116.5,
+        "fixed_mbps": 117.5,
+        "mobile_latency_ms": 26.4
+      },
+      "confidence": "high",
+      "sources": [
+        "ookla_open_data",
+        "openstreetmap"
+      ]
+    },
+    "housing_residential": {
+      "score": 7,
+      "available_infrastructure": [
+        "Land cover: 69% built up, 20% green, 10% cropland, 0% water"
+      ],
+      "gaps": [
+        "Little residential area: 15% of the sector"
+      ],
+      "evidence": {
+        "built_up_pct": 69.0,
+        "residential_landuse_pct": 15.4,
+        "park_avg_km": 0.24
+      },
+      "confidence": "medium",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "Housing prices and occupancy are not in free data."
+    },
+    "industry_manufacturing": {
+      "score": 1,
+      "available_infrastructure": [
+        "1 x factory / works in the sector: Adani Connex Noida"
+      ],
+      "gaps": [
+        "Little or no industrial area: 0% of the sector"
+      ],
+      "evidence": {
+        "industrial_landuse_pct": 0.0
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "A low score means the sector is not an industrial area, which is normal for residential sectors."
+    },
+    "environment_ecology": {
+      "score": 7,
+      "available_infrastructure": [
+        "34 x park / garden in the sector: D Park, Ericsson Park, NetEdge Garden, Sector 62 B Block Rain Water Warvesting Park",
+        "Land cover: 69% built up, 20% green, 10% cropland, 0% water"
+      ],
+      "gaps": [],
+      "evidence": {
+        "green_cover_pct": 19.8,
+        "park_area_pct": 8.1,
+        "park_avg_km": 0.24
+      },
+      "confidence": "high",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "Air quality is not included (OpenAQ has a free key but only a few stations in Noida)."
+    },
+    "sports_recreation": {
+      "score": 9,
+      "available_infrastructure": [
+        "10 x sports facility in the sector: Common play field, Girl's Gym, JIIT Basketball Court, Open Badminton Court",
+        "34 x park / garden in the sector: D Park, Ericsson Park, NetEdge Garden, Sector 62 B Block Rain Water Warvesting Park",
+        "1 x playground in the sector: C Block Ground"
+      ],
+      "gaps": [],
+      "evidence": {
+        "sports_avg_km": 1.15,
+        "park_avg_km": 0.24,
+        "playground_avg_km": 0.89
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "tourism_culture": {
+      "score": 10,
+      "available_infrastructure": [
+        "Nearest tourist place / museum: Aditya Mall, 0.7 km from the sector",
+        "3 x cinema / theatre / community centre in the sector: Open Air Theater, Reserve Bank Ashiana Apartments, Student Activity Center",
+        "Nearest shopping mall (no name on map): 0.3 km from the sector",
+        "6 x hotel in the sector: H4, H5, JSS Girls Hostel, N7, Rajendra Bhavan and 1 more",
+        "3 x place of worship in the sector: Mandir, Shree Vinayaka temple"
+      ],
+      "gaps": [],
+      "evidence": {
+        "culture_avg_km": 0.79,
+        "mall_avg_km": 1.45,
+        "tourism_avg_km": 2.0,
+        "hotel_avg_km": 0.81
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "agriculture_rural": {
+      "score": 2,
+      "available_infrastructure": [
+        "Land cover: 69% built up, 20% green, 10% cropland, 0% water"
+      ],
+      "gaps": [
+        "Little farmland: 10% cropland",
+        "Little mapped farmland: 1% of the sector"
+      ],
+      "evidence": {
+        "cropland_pct": 9.8,
+        "farmland_landuse_pct": 1.0
+      },
+      "confidence": "high",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "A low score is normal for city sectors; it means little farming, not a problem."
+    },
+    "government_admin": {
+      "score": 9,
+      "available_infrastructure": [
+        "3 x government office / court in the sector: National Centre for Medium Range Weather Forecasting, National School of Open Schooling, The Institute of Chartered Accountants of India (ICAI), Noida",
+        "Nearest post office: DTDC, 0.5 km from the sector"
+      ],
+      "gaps": [],
+      "evidence": {
+        "government_avg_km": 0.89,
+        "post_office_avg_km": 1.7
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Few government offices are mapped in OpenStreetMap."
+    },
+    "financial_banking": {
+      "score": 7,
+      "available_infrastructure": [
+        "3 x bank in the sector: Bank of India, Oriental Bank of Commerce, State Bank of India",
+        "1 x ATM in the sector"
+      ],
+      "gaps": [
+        "Few banks / ATMs: 1.0 per km2"
+      ],
+      "evidence": {
+        "bank_avg_km": 0.57,
+        "atm_avg_km": 1.07,
+        "bank_atm_per_km2": 0.97
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "OpenStreetMap misses many ATMs; Google Places would be more complete."
+    }
+  }
 }

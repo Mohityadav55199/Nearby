@@ -78,5 +78,332 @@
   "centroid_method": "centroid",
   "polygon_area_km2": 0.734,
   "plan_coverage": null,
-  "warnings": []
+  "warnings": [],
+  "infrastructure_assessment": {
+    "mobility_transport": {
+      "score": 6,
+      "available_infrastructure": [
+        "1 x metro station in the sector: Noida Sector 143",
+        "Nearest parking (no name on map): 1.6 km from the sector",
+        "Road network: 25.0 km of road per km2"
+      ],
+      "gaps": [
+        "Few bus stops: 0.0 per km2",
+        "Fuel station is far: 4.8 km away on average",
+        "No bus stop found within 3 km of the sector",
+        "No fuel station found within 3 km of the sector",
+        "No EV charging point found within 3 km of the sector"
+      ],
+      "evidence": {
+        "metro_station_avg_km": 0.37,
+        "bus_stop_per_km2": 0.0,
+        "road_km_per_km2": 25.0,
+        "major_road_avg_km": 0.26,
+        "fuel_avg_km": 4.84
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Traffic congestion is not included (needs a traffic API such as TomTom or Google Routes)."
+    },
+    "healthcare": {
+      "score": 4,
+      "available_infrastructure": [
+        "Nearest hospital: Felix Hospital, 1.3 km from the sector"
+      ],
+      "gaps": [
+        "Clinic / doctor is far: 3.9 km away on average",
+        "Pharmacy is far: 7.3 km away on average",
+        "No clinic / doctor found within 3 km of the sector",
+        "No pharmacy found within 3 km of the sector"
+      ],
+      "evidence": {
+        "hospital_avg_km": 1.81,
+        "clinic_avg_km": 3.9,
+        "pharmacy_avg_km": 7.27
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "OpenStreetMap misses some clinics and pharmacies; Google Places would be more complete."
+    },
+    "education": {
+      "score": 7,
+      "available_infrastructure": [
+        "Nearest school: Shiv Nadar School, NOIDA, 0.4 km from the sector",
+        "Nearest college / university: Panchsheel Balak Inter College, 2.8 km from the sector"
+      ],
+      "gaps": [
+        "Library is far: 5.9 km away on average",
+        "No library found within 3 km of the sector"
+      ],
+      "evidence": {
+        "school_avg_km": 1.15,
+        "college_avg_km": 3.35,
+        "library_avg_km": 5.9
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "sanitation_sewage": {
+      "score": 6,
+      "available_infrastructure": [
+        "Nearest public toilet (no name on map): 1.0 km from the sector",
+        "Nearest sewage treatment plant (no name on map): 0.9 km from the sector"
+      ],
+      "gaps": [
+        "Waste / recycling point is far: 8.5 km away on average",
+        "No waste / recycling point found within 3 km of the sector"
+      ],
+      "evidence": {
+        "toilet_avg_km": 1.72,
+        "waste_avg_km": 8.49,
+        "sewage_plant_avg_km": 1.52
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Sewer connections and drain quality are not in free data (needs Noida Authority data)."
+    },
+    "water_supply": {
+      "score": 6,
+      "available_infrastructure": [
+        "Nearest water tank / water works (no name on map): 0.5 km from the sector"
+      ],
+      "gaps": [
+        "Public drinking water point is far: 12.6 km away on average",
+        "No drinking water point found within 3 km of the sector"
+      ],
+      "evidence": {
+        "water_facility_avg_km": 1.03,
+        "drinking_water_avg_km": 12.55
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Supply hours and water quality are not in free data (needs Noida Authority Jal department data)."
+    },
+    "safety_police": {
+      "score": 5,
+      "available_infrastructure": [
+        "Nearest police station: Sector 135 Police, 1.5 km from the sector"
+      ],
+      "gaps": [
+        "Fire station is far: 16.1 km away on average",
+        "No fire station found within 3 km of the sector"
+      ],
+      "evidence": {
+        "police_avg_km": 2.14,
+        "fire_station_avg_km": 16.1
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Crime numbers are not published per sector (needs UP Police data)."
+    },
+    "electricity_power": {
+      "score": 7,
+      "available_infrastructure": [
+        "Nearest power substation: Noida Sector 129, 2.3 km from the sector"
+      ],
+      "gaps": [
+        "Power substation is far: 3.0 km away on average"
+      ],
+      "evidence": {
+        "substation_avg_km": 2.98,
+        "built_up_pct": 64.4
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap",
+        "esa_worldcover"
+      ],
+      "note": "Power cuts and supply hours are not in free data (needs UPPCL data)."
+    },
+    "telecom_digital": {
+      "score": 6,
+      "available_infrastructure": [
+        "Mobile internet: 95 Mbps average download (95 speed tests, 2026 Q3)",
+        "Home internet: 128 Mbps average download (335 speed tests, 2026 Q3)"
+      ],
+      "gaps": [
+        "No telecom tower found within 3 km of the sector"
+      ],
+      "evidence": {
+        "mobile_mbps": 94.8,
+        "fixed_mbps": 127.7,
+        "mobile_latency_ms": 43.0
+      },
+      "confidence": "high",
+      "sources": [
+        "ookla_open_data",
+        "openstreetmap"
+      ]
+    },
+    "housing_residential": {
+      "score": 10,
+      "available_infrastructure": [
+        "Land cover: 64% built up, 18% green, 16% cropland, 0% water"
+      ],
+      "gaps": [],
+      "evidence": {
+        "built_up_pct": 64.4,
+        "residential_landuse_pct": 65.3,
+        "park_avg_km": 0.3
+      },
+      "confidence": "medium",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "Housing prices and occupancy are not in free data."
+    },
+    "industry_manufacturing": {
+      "score": 1,
+      "available_infrastructure": [],
+      "gaps": [
+        "Little or no industrial area: 0% of the sector",
+        "No factory / works found within 3 km of the sector"
+      ],
+      "evidence": {
+        "industrial_landuse_pct": 0.0
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "A low score means the sector is not an industrial area, which is normal for residential sectors."
+    },
+    "environment_ecology": {
+      "score": 6,
+      "available_infrastructure": [
+        "2 x park / garden in the sector: Noida Authority Park",
+        "Land cover: 64% built up, 18% green, 16% cropland, 0% water"
+      ],
+      "gaps": [
+        "Little park area: 3% of the sector"
+      ],
+      "evidence": {
+        "green_cover_pct": 18.2,
+        "park_area_pct": 2.5,
+        "park_avg_km": 0.3
+      },
+      "confidence": "high",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "Air quality is not included (OpenAQ has a free key but only a few stations in Noida)."
+    },
+    "sports_recreation": {
+      "score": 7,
+      "available_infrastructure": [
+        "Nearest sports facility (no name on map): 0.4 km from the sector",
+        "2 x park / garden in the sector: Noida Authority Park"
+      ],
+      "gaps": [
+        "Playground is far: 3.6 km away on average",
+        "No playground found within 3 km of the sector"
+      ],
+      "evidence": {
+        "sports_avg_km": 1.13,
+        "park_avg_km": 0.3,
+        "playground_avg_km": 3.61
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "tourism_culture": {
+      "score": 7,
+      "available_infrastructure": [
+        "Nearest cinema / theatre / community centre (no name on map): 2.3 km from the sector",
+        "Nearest shopping mall: Commercial 1 , Paras Tierea, 1.1 km from the sector",
+        "Nearest hotel: Sandal Hotel, 1.3 km from the sector",
+        "Nearest place of worship: Logix Blossom County Temple, 1.2 km from the sector"
+      ],
+      "gaps": [
+        "Tourist place / museum is far: 7.3 km away on average",
+        "No tourist place / museum found within 3 km of the sector"
+      ],
+      "evidence": {
+        "culture_avg_km": 2.76,
+        "mall_avg_km": 1.63,
+        "tourism_avg_km": 7.31,
+        "hotel_avg_km": 2.0
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ]
+    },
+    "agriculture_rural": {
+      "score": 2,
+      "available_infrastructure": [
+        "Land cover: 64% built up, 18% green, 16% cropland, 0% water"
+      ],
+      "gaps": [
+        "Little farmland: 16% cropland",
+        "Little mapped farmland: 0% of the sector"
+      ],
+      "evidence": {
+        "cropland_pct": 15.9,
+        "farmland_landuse_pct": 0.0
+      },
+      "confidence": "high",
+      "sources": [
+        "esa_worldcover",
+        "openstreetmap"
+      ],
+      "note": "A low score is normal for city sectors; it means little farming, not a problem."
+    },
+    "government_admin": {
+      "score": 2,
+      "available_infrastructure": [],
+      "gaps": [
+        "Government office is far: 5.0 km away on average",
+        "Post office is far: 5.1 km away on average",
+        "No government office / court found within 3 km of the sector",
+        "No post office found within 3 km of the sector"
+      ],
+      "evidence": {
+        "government_avg_km": 5.02,
+        "post_office_avg_km": 5.08
+      },
+      "confidence": "low",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "Few government offices are mapped in OpenStreetMap."
+    },
+    "financial_banking": {
+      "score": 1,
+      "available_infrastructure": [],
+      "gaps": [
+        "Bank is far: 7.2 km away on average",
+        "ATM is far: 5.1 km away on average",
+        "Few banks / ATMs: 0.0 per km2",
+        "No bank found within 3 km of the sector",
+        "No ATM found within 3 km of the sector"
+      ],
+      "evidence": {
+        "bank_avg_km": 7.19,
+        "atm_avg_km": 5.1,
+        "bank_atm_per_km2": 0.0
+      },
+      "confidence": "medium",
+      "sources": [
+        "openstreetmap"
+      ],
+      "note": "OpenStreetMap misses many ATMs; Google Places would be more complete."
+    }
+  }
 }
